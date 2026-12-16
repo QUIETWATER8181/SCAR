@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scar-local"
+version = "0.4.0"
+description = "Read bounded file projections and preview dependency-aware edits"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+office = ["python-docx>=1.1", "python-pptx>=1.0", "openpyxl>=3.1", "pypdf>=6"]
+visual = ["Pillow>=10", "pypdfium2>=4"]
+tokens = ["tiktoken>=0.8"]
+
+[project.scripts]
+scar-local = "scar_local.cli:main"
+
+[tool.setuptools]
+packages = ["scar_local"]
+package-dir = {scar_local = "reference"}
+
+[tool.setuptools.package-data]
+scar_local = ["windows-ocr.ps1"]

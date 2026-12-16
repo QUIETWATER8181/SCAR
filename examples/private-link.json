@@ -1,0 +1,10 @@
+{
+  "profile": "document",
+  "infer": true,
+  "literal_fields": ["value", "text"],
+  "elements": {
+    "price": {"value": 60},
+    "label": {"text": "60", "pullFrom": "price"},
+    "notes": {"text": "draft"}
+  }
+}

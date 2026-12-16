@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>SCAR · 移动切点</title>
+<style>
+:root {
+ color-scheme: light dark;
+ --bg:light-dark(#f5f5f0,#121716); --ink:light-dark(#18201f,#e5ede9);
+ --minor:light-dark(#536360,#9fb0aa); --line:light-dark(#d6ddd7,#32403d);
+ --paper:light-dark(#fff,#19201f); --ok:light-dark(#006752,#72d8bb);
+ --teal:light-dark(#187e6a,#59b69e); --ghost:light-dark(#e4eee9,#253b35);
+ --warn:light-dark(#ad3d17,#ffa276); --faint:light-dark(#fce6d7,#462d23);
+ --mono:ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box} body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1080px,94%);margin:auto;padding:30px 0 24px}
+header,.inline,.row,.readout,.status{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font:700 22px var(--mono);letter-spacing:.07em}
+mark{display:block;transform:skew(-22deg);width:24px;height:22px;background:linear-gradient(to right,var(--ink) 40%,transparent 40% 56%,var(--teal) 56%)}
+small,.minor,footer{font-size:13px;color:var(--minor)}
+h1{letter-spacing:-.035em;font-size:clamp(24px,4vw,39px);margin:0;line-height:1.25}
+h2{font-size:17px;margin:0;font-weight:600}
+p{margin:0}.lead{align-items:flex-end;margin:30px 0 24px;flex-wrap:wrap}.lead p{margin-top:9px;color:var(--minor);font-size:15px}
+.choices{display:flex;background:var(--ghost);padding:4px;border-radius:10px;gap:3px}
+button{color:var(--ink);border:none;cursor:pointer;background:transparent;font:inherit;font-size:14px;border-radius:7px;padding:10px 18px;min-height:44px}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+button:disabled{cursor:default;opacity:.55}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+.board{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:clamp(16px,3vw,30px)}
+.readout{flex-wrap:wrap;margin-bottom:20px}
+#frames{font:600 30px/1.1 var(--mono);letter-spacing:-1px}
+#clock{font:14px var(--mono);color:var(--minor)}
+#control{width:100%;max-width:59%;display:flex;align-items:center;gap:12px}
+#control button{font:20px var(--mono);background:var(--bg);padding:0 12px}
+input{width:100%;min-width:0;height:34px;margin:0;accent-color:var(--ok);cursor:ew-resize}
+#timeline{display:grid;grid-template-columns:80px minmax(0,1fr) 118px;grid-template-rows:36px repeat(3,62px);gap:0 18px;align-items:center}
+.timegrid{position:relative;grid-area:1/2/5/3;display:grid;padding:36px 0 0;grid-template-rows:repeat(3,62px);background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 25%);border-right:1px solid var(--line)}
+.tick{position:absolute;top:4px;transform:translateX(-50%);color:var(--minor);font:12px var(--mono);background:var(--paper);padding:0 2px}
+.rail{height:20px;position:relative;align-self:center;background:color-mix(in srgb,var(--minor) 6%,transparent)}
+.bar,.over{position:absolute;top:0;bottom:0;background:var(--teal);border-radius:3px}
+.over{background:repeating-linear-gradient(120deg,var(--warn) 0 3px,var(--faint) 3px 6px);border-radius:0 3px 3px 0}
+#bar2{background:repeating-linear-gradient(90deg,var(--teal) 0 5px,transparent 5px 7px);opacity:.8}
+#cursor{position:absolute;top:26px;bottom:0;width:2px;background:var(--ink);transform:translateX(-1px)}
+#cursor:before{content:"";position:absolute;left:-5px;top:0;border:6px solid transparent;border-top:8px solid var(--ink)}
+.track{font-size:15px}.note{text-align:right;color:var(--ok);font-size:14px;font-variant-numeric:tabular-nums}.note.fail{color:var(--warn)}
+.label{color:var(--minor);font-size:12px}.top{padding-bottom:9px}
+#rotor{width:76px;height:76px;flex-shrink:0}
+#current,#next{transition:transform .16s ease-out;transform-origin:40px 40px}
+.phase{border-top:1px solid var(--line);padding:18px 0 0;margin-top:12px;display:grid;grid-template-columns:80px 1fr auto;gap:18px;align-items:center}
+.phase strong{font:500 19px var(--mono)}.phase .minor{margin-top:4px}
+#summary{font-size:15px}.status{padding:20px 0 12px;flex-wrap:wrap}
+#decision{color:var(--ok);font-weight:600}
+#decision[data-fail=true]{color:var(--warn)}
+#stats{font:14px var(--mono)}
+details{border-top:1px solid var(--line);margin-top:12px;padding:12px 0}
+summary{cursor:pointer;font-size:14px}pre{font:14px/1.5 var(--mono);padding:16px 20px;margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--ghost);border-radius:10px}
+footer{padding-top:10px}
+@media(max-width:640px){
+ main{padding-top:16px}.lead{margin:18px 0}#control{max-width:none}.readout{margin-bottom:10px}
+ .choices{width:100%}.choices button{flex:1}.track,.note{font-size:13px}
+ #timeline{grid-template-columns:58px minmax(0,1fr) 75px;grid-template-rows:36px repeat(3,54px);gap:0 10px}.timegrid{grid-template-rows:repeat(3,54px)}
+ .phase{grid-template-columns:62px 1fr;gap:10px}.phase .note{grid-column:2;text-align:left}.phase strong{font-size:17px}
+ #rotor{width:62px;height:62px}.tick{font-size:11px}.minor,footer{font-size:12px}
+}
+@media(max-width:400px){.board{padding:13px}.inline{gap:7px}#timeline{grid-template-columns:50px minmax(0,1fr) 65px;gap:0 8px}
+ .track,.note{font-size:12px}.tick:nth-child(even){display:none}.lead p{font-size:14px}.logo{font-size:18px}
+ .choices button{padding:6px}}
+@media(prefers-reduced-motion:reduce){#current,#next{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo"><mark aria-hidden="true"></mark>SCAR</div><small>边界实验　/　30 fps</small></header>
+<section class="lead row">
+<div><h1>剪短第一镜，哪里会变？</h1><p>拖动切点，检查字幕、音效和转盘的衔接。</p></div>
+<div class="choices" role="group" aria-label="对照方案"><button id="original" aria-pressed="true">只移切点</button><button id="adjusted" aria-pressed="false">看调整方案</button></div>
+</section>
+<section class="board" aria-label="切点实验">
+<div class="readout">
+<div class="inline"><label for="cut">第一镜</label><output id="frames" for="cut"></output><span id="clock"></span></div>
+<div id="control"><button id="minus" aria-label="减少一帧">−</button><input type="range" id="cut" min="72" max="140" value="100" step="1"><button id="plus" aria-label="增加一帧">+</button></div>
+</div>
+<div id="timeline" role="img" aria-label="切点与三条时间轨">
+<span class="label top">帧</span><span class="label top" style="grid-column:3;text-align:right">边界检查</span>
+<div class="timegrid" aria-hidden="true">
+<span class="tick" style="left:0">0</span><span class="tick" style="left:25%">40</span><span class="tick" style="left:50%">80</span><span class="tick" style="left:75%">120</span><span class="tick" style="left:100%">160</span>
+<div class="rail"><div class="bar" id="bar0"></div><div class="over" id="over0"></div></div>
+<div class="rail"><div class="bar" id="bar1"></div><div class="over" id="over1"></div></div>
+<div class="rail"><div class="bar" id="bar2"></div><div class="over" id="over2"></div></div>
+<div id="cursor"></div>
+</div>
+<span class="track">标题字幕</span><span class="note" id="note0"></span>
+<span class="track">提示音</span><span class="note" id="note1"></span>
+<span class="track">环境声</span><span class="note" id="note2"></span>
+</div>
+<div class="phase">
+<svg id="rotor" role="img" aria-label="转盘相位比较" viewBox="0 0 80 80">
+<circle cx="40" cy="40" r="36" fill="var(--bg)"/>
+<circle cx="40" cy="40" r="32" fill="none" stroke="var(--minor)" stroke-dasharray="1.3 7.077" stroke-width="3"/>
+<g id="next" stroke="var(--warn)" stroke-width="2.5" fill="none"><line x1="40" x2="40" y1="40" y2="8" stroke-dasharray="3 3"/><circle cx="40" cy="8" r="4"/></g>
+<g id="current" stroke="var(--ok)" stroke-width="4" fill="var(--ok)"><line x1="40" x2="40" y1="40" y2="17"/><circle cx="40" cy="17" r="2"/></g>
+<circle cx="40" cy="40" r="4" fill="var(--ink)"/>
+</svg>
+<div><h2>转盘相位　<strong id="phases"></strong></h2><div class="minor">实线表示末态，虚线表示起点。</div></div>
+<div class="note" id="angle"></div>
+</div>
+</section>
+<div class="status" aria-live="polite"><div id="summary"><span id="decision"></span>　<span id="description"></span></div><div id="stats"></div></div>
+<details><summary>查看当前提案的字段改动</summary><pre id="patch"></pre></details>
+<footer>离线样例 · 原始切点为第 120 帧。每个可选位置均由 SCAR 预演并与全量检查对照。环境声已获准延续到第二镜。本页不写入工程。</footer>
+</main>
+<script type="application/json" id="evidence">{{verified}}</script>
+<script>
+'use strict'
+const evidence=JSON.parse(document.getElementById('evidence').textContent)
+const get=id=>document.getElementById(id)
+const cut=get('cut')
+let preferRepair=false
+function note(id, bad, text){
+ const el=get(id)
+ el.textContent=text
+ el.classList.toggle('fail',bad)
+}
+function setBar(id,x,end){
+ const bar=get(id)
+ bar.style.left=(100*x/160)+'%'
+ bar.style.width=(100*Math.max(0,end-x)/160)+'%'
+}
+function draw(){
+ const frame=Number(cut.value), states=evidence.states[frame]
+ const repaired=preferRepair&&states.length>1
+ const point=states[repaired?1:0], failures=point.failed.length
+ get('frames').textContent=frame+' 帧'
+ get('clock').textContent=(frame/evidence.fps).toFixed(2)+' 秒'
+ cut.setAttribute('aria-valuetext',frame+' 帧')
+ get('cursor').style.left=100*frame/160+'%'
+ get('original').setAttribute('aria-pressed',String(!repaired))
+ get('adjusted').setAttribute('aria-pressed',String(repaired))
+ get('adjusted').disabled=states.length===1
+ get('minus').disabled=frame===Number(cut.min)
+ get('plus').disabled=frame===Number(cut.max)
+ const names=['标题字幕','提示音','环境声']
+ const summary=[point.caption,point.sound,point.ambience].map(([x,end],i)=>{
+   const extra=i===2?0:Math.max(0,end-frame)
+   setBar('bar'+i,x,end-extra)
+   setBar('over'+i,Math.max(frame,x),extra?end:0)
+   const msg=extra?'超出 '+extra+' 帧':i===2?'允许延续':end===frame?'恰好结束':'已结束'
+   note('note'+i,extra>0,msg)
+   return names[i]+msg
+ })
+ get('timeline').setAttribute('aria-label',summary.join('，'))
+ get('current').style.transform='rotate('+point.angle+'deg)'
+ get('next').style.transform='rotate('+point.next+'deg)'
+ get('phases').textContent=point.angle+'° → '+point.next+'°'
+ note('angle',point.arc!==0,point.arc?'相差 '+Math.abs(point.arc)+'°':'连续')
+ get('decision').textContent=frame===120?'原始状态':failures?'拒绝写入':'校验通过'
+ get('decision').dataset.fail=String(failures>0)
+ get('description').textContent=failures?failures+' 处边界失配':repaired?'保留切点，联动调整 '+(Object.keys(point.patch).length-1)+' 个对象':'没有改动'
+ get('stats').textContent='重算 '+point.evaluated+' / '+evidence.rules+' 条规则'
+ get('patch').textContent=JSON.stringify(frame===120?{}:point.patch,null,2)
+}
+cut.addEventListener('input',draw)
+get('original').onclick=()=>{preferRepair=false; draw()}
+get('adjusted').onclick=()=>{preferRepair=true; draw()}
+get('minus').onclick=()=>{cut.stepDown(); draw()}
+get('plus').onclick=()=>{cut.stepUp(); draw()}
+draw()
+</script>
+</body>
+</html>

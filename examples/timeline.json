@@ -1,0 +1,24 @@
+{
+  "profile": "timeline",
+  "fps": 30,
+  "shots": [
+    {"id": "open", "frames": 120, "layout": "wide"},
+    {"id": "detail", "frames": 90, "layout": "close", "changeLayout": true},
+    {"id": "outro", "frames": 60, "layout": "wide", "changeLayout": true}
+  ],
+  "assets": [
+    {"id": "bell", "frames": 30},
+    {"id": "room", "frames": 70}
+  ],
+  "cues": [
+    {"id": "title", "kind": "caption", "shotId": "open", "start": 14, "duration": 96},
+    {"id": "ring", "kind": "sound", "shotId": "open", "assetId": "bell", "start": 88, "tail": 2},
+    {"id": "ambience", "kind": "sound", "shotId": "open", "assetId": "room", "start": 80, "through": "detail"},
+    {"id": "credits", "kind": "caption", "shotId": "outro", "start": 0, "duration": 45}
+  ],
+  "motions": [
+    {"id": "rotorA", "subject": "disc", "shotId": "open", "phase": 0, "speed": 3},
+    {"id": "rotorB", "subject": "disc", "shotId": "detail", "phase": 0, "speed": 2},
+    {"id": "rotorC", "subject": "disc", "shotId": "outro", "phase": 180, "speed": 0}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "bindings": {
+    "line": {
+      "match": {"source": "parts", "prefix": "row:", "path": ["cells", 0], "equals": "SKU007"},
+      "fields": {
+        "quantity": {"path": ["cells", 1], "as": "number"},
+        "unit": {"path": ["cells", 2], "as": "number"}
+      }
+    },
+    "display": {
+      "id": "card#key:total",
+      "fields": {"amount": {"path": ["value"], "as": "number"}}
+    }
+  },
+  "observations": {
+    "calculated": {"amount": ["mul", ["get", "line", "unit"], ["get", "line", "quantity"]]}
+  },
+  "rules": [
+    {"id": "total", "mode": "continuous", "left": "calculated", "right": "display", "field": "amount", "epsilon": 0.000001, "severity": "error"}
+  ]
+}

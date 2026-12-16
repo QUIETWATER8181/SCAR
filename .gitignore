@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Local dependencies and builds
+node_modules/
+dist/
+coverage/
+*.log
+
+# Local scratch
+.tmp/
+scratch/
+
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local SCAR caches may contain private file projections
+*.scar.db
+*.scar.db-*
+*.scar.sqlite
+*.scar.sqlite-*
+
+# Python build products
+*.egg-info/
+build/
+*.pyz
+*.whl

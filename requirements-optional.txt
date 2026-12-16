@@ -1,0 +1,10 @@
+# Select only the integrations you need. FFmpeg/ffprobe and local OCR are external.
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
+pypdf>=6
+pypdfium2>=4
+Pillow>=10
+tiktoken>=0.8
+# PDF integration test only
+reportlab>=4
