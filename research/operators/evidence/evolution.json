@@ -1,0 +1,1122 @@
+{
+  "events": [
+    [
+      {
+        "at": 2,
+        "op": 42,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 3,
+        "op": 47,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 5,
+        "op": 6,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 18,
+        "op": 14,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 18,
+        "op": 42,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 19,
+        "op": 14,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 19,
+        "op": 22,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 20,
+        "op": 6,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 20,
+        "op": 14,
+        "state": "return",
+        "support": 3
+      },
+      {
+        "at": 34,
+        "op": 22,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 36,
+        "op": 6,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 36,
+        "op": 42,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 36,
+        "op": 47,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 37,
+        "op": 6,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 37,
+        "op": 47,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 38,
+        "op": 6,
+        "state": "return",
+        "support": 3
+      },
+      {
+        "at": 38,
+        "op": 14,
+        "state": "retire",
+        "support": 2
+      }
+    ],
+    [
+      {
+        "at": 2,
+        "op": 107,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 3,
+        "op": 110,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 4,
+        "op": 22,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 19,
+        "op": 22,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 19,
+        "op": 46,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 20,
+        "op": 44,
+        "state": "admit",
+        "support": 3
+      },
+      {
+        "at": 20,
+        "op": 46,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 21,
+        "op": 23,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 21,
+        "op": 110,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 23,
+        "op": 23,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 23,
+        "op": 46,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 37,
+        "op": 22,
+        "state": "return",
+        "support": 3
+      },
+      {
+        "at": 37,
+        "op": 46,
+        "state": "retire",
+        "support": 3
+      },
+      {
+        "at": 38,
+        "op": 44,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 38,
+        "op": 46,
+        "state": "return",
+        "support": 3
+      },
+      {
+        "at": 39,
+        "op": 46,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 39,
+        "op": 110,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 46,
+        "op": 22,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 47,
+        "op": 22,
+        "state": "return",
+        "support": 2
+      }
+    ],
+    [
+      {
+        "at": 2,
+        "op": 43,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 3,
+        "op": 47,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 8,
+        "op": 61,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 15,
+        "op": 47,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 16,
+        "op": 47,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 20,
+        "op": 6,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 20,
+        "op": 47,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 21,
+        "op": 47,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 21,
+        "op": 61,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 22,
+        "op": 46,
+        "state": "admit",
+        "support": 2
+      },
+      {
+        "at": 22,
+        "op": 47,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 36,
+        "op": 46,
+        "state": "retire",
+        "support": 2
+      },
+      {
+        "at": 36,
+        "op": 61,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 40,
+        "op": 6,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 40,
+        "op": 47,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 42,
+        "op": 47,
+        "state": "retire",
+        "support": 1
+      },
+      {
+        "at": 44,
+        "op": 47,
+        "state": "return",
+        "support": 2
+      },
+      {
+        "at": 47,
+        "op": 61,
+        "state": "retire",
+        "support": 1
+      }
+    ]
+  ],
+  "log": "06fddc7a802cdb5772e9a74b9e470b3225a19e41420c31955b4a2d237bd07468",
+  "scores": {
+    "all": {
+      "cold": {
+        "broadProof": 144,
+        "correct": 9216,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 144,
+        "ok12": 1742,
+        "ok16": 3453,
+        "paid": 3023,
+        "success": 144,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 144,
+        "correct": 9216,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 138,
+        "n": 144,
+        "ok12": 1779,
+        "ok16": 5644,
+        "paid": 2801,
+        "success": 144,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 144,
+        "correct": 9216,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 138,
+        "n": 144,
+        "ok12": 1802,
+        "ok16": 5859,
+        "paid": 2757,
+        "success": 144,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 57,
+        "correct": 9216,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 138,
+        "n": 144,
+        "ok12": 4525,
+        "ok16": 6945,
+        "paid": 2409,
+        "success": 144,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 144,
+        "correct": 9216,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 144,
+        "ok12": 1752,
+        "ok16": 2989,
+        "paid": 5029,
+        "success": 144,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 6,
+        "correct": 8320,
+        "err12": 673,
+        "err16": 893,
+        "hostGrant": 87,
+        "installed": 138,
+        "n": 144,
+        "ok12": 5783,
+        "ok16": 8067,
+        "paid": 1978,
+        "success": 93,
+        "tasks": 9216,
+        "wait": 0,
+        "wrong": 896
+      }
+    },
+    "covered": {
+      "cold": {
+        "broadProof": 87,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 87,
+        "ok12": 1053,
+        "ok16": 2041,
+        "paid": 1841,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 87,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 87,
+        "n": 87,
+        "ok12": 1080,
+        "ok16": 3682,
+        "paid": 1658,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 87,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 87,
+        "n": 87,
+        "ok12": 1113,
+        "ok16": 4478,
+        "paid": 1538,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 0,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 87,
+        "n": 87,
+        "ok12": 3836,
+        "ok16": 5564,
+        "paid": 1190,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 87,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 87,
+        "ok12": 1049,
+        "ok16": 1712,
+        "paid": 3120,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 0,
+        "correct": 5568,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 87,
+        "n": 87,
+        "ok12": 3836,
+        "ok16": 5564,
+        "paid": 1190,
+        "success": 87,
+        "tasks": 5568,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "normal": {
+      "cold": {
+        "broadProof": 126,
+        "correct": 8064,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 126,
+        "ok12": 1526,
+        "ok16": 3007,
+        "paid": 2649,
+        "success": 126,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 126,
+        "correct": 8064,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 120,
+        "n": 126,
+        "ok12": 1560,
+        "ok16": 5209,
+        "paid": 2414,
+        "success": 126,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 126,
+        "correct": 8064,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 120,
+        "n": 126,
+        "ok12": 1586,
+        "ok16": 5474,
+        "paid": 2363,
+        "success": 126,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 39,
+        "correct": 8064,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 120,
+        "n": 126,
+        "ok12": 4309,
+        "ok16": 6560,
+        "paid": 2015,
+        "success": 126,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 126,
+        "correct": 8064,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 87,
+        "installed": 0,
+        "n": 126,
+        "ok12": 1533,
+        "ok16": 2625,
+        "paid": 4418,
+        "success": 126,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 6,
+        "correct": 7536,
+        "err12": 410,
+        "err16": 525,
+        "hostGrant": 87,
+        "installed": 120,
+        "n": 126,
+        "ok12": 5162,
+        "ok16": 7283,
+        "paid": 1742,
+        "success": 93,
+        "tasks": 8064,
+        "wait": 0,
+        "wrong": 528
+      }
+    },
+    "other": {
+      "cold": {
+        "broadProof": 57,
+        "correct": 3648,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 0,
+        "n": 57,
+        "ok12": 689,
+        "ok16": 1412,
+        "paid": 1182,
+        "success": 57,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 57,
+        "correct": 3648,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 51,
+        "n": 57,
+        "ok12": 699,
+        "ok16": 1962,
+        "paid": 1143,
+        "success": 57,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 57,
+        "correct": 3648,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 51,
+        "n": 57,
+        "ok12": 689,
+        "ok16": 1381,
+        "paid": 1219,
+        "success": 57,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 57,
+        "correct": 3648,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 51,
+        "n": 57,
+        "ok12": 689,
+        "ok16": 1381,
+        "paid": 1219,
+        "success": 57,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 57,
+        "correct": 3648,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 0,
+        "n": 57,
+        "ok12": 703,
+        "ok16": 1277,
+        "paid": 1909,
+        "success": 57,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 6,
+        "correct": 2752,
+        "err12": 673,
+        "err16": 893,
+        "hostGrant": 0,
+        "installed": 51,
+        "n": 57,
+        "ok12": 1947,
+        "ok16": 2503,
+        "paid": 788,
+        "success": 6,
+        "tasks": 3648,
+        "wait": 0,
+        "wrong": 896
+      }
+    },
+    "phase0": {
+      "cold": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 29,
+        "installed": 0,
+        "n": 48,
+        "ok12": 581,
+        "ok16": 1168,
+        "paid": 1004,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 29,
+        "installed": 42,
+        "n": 48,
+        "ok12": 591,
+        "ok16": 2027,
+        "paid": 909,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 29,
+        "installed": 42,
+        "n": 48,
+        "ok12": 591,
+        "ok16": 2027,
+        "paid": 909,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 19,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 29,
+        "installed": 42,
+        "n": 48,
+        "ok12": 1567,
+        "ok16": 2372,
+        "paid": 785,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 29,
+        "installed": 0,
+        "n": 48,
+        "ok12": 577,
+        "ok16": 946,
+        "paid": 1707,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 6,
+        "correct": 2811,
+        "err12": 227,
+        "err16": 261,
+        "hostGrant": 29,
+        "installed": 42,
+        "n": 48,
+        "ok12": 1918,
+        "ok16": 2575,
+        "paid": 671,
+        "success": 35,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 261
+      }
+    },
+    "phase1": {
+      "cold": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 30,
+        "installed": 0,
+        "n": 48,
+        "ok12": 581,
+        "ok16": 1139,
+        "paid": 1007,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 30,
+        "installed": 48,
+        "n": 48,
+        "ok12": 590,
+        "ok16": 1233,
+        "paid": 1024,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 30,
+        "installed": 48,
+        "n": 48,
+        "ok12": 580,
+        "ok16": 1998,
+        "paid": 904,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 18,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 30,
+        "installed": 48,
+        "n": 48,
+        "ok12": 1446,
+        "ok16": 2376,
+        "paid": 796,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 30,
+        "installed": 0,
+        "n": 48,
+        "ok12": 583,
+        "ok16": 1025,
+        "paid": 1651,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 0,
+        "correct": 2799,
+        "err12": 213,
+        "err16": 273,
+        "hostGrant": 30,
+        "installed": 48,
+        "n": 48,
+        "ok12": 1922,
+        "ok16": 2799,
+        "paid": 655,
+        "success": 30,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 273
+      }
+    },
+    "phase2": {
+      "cold": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 28,
+        "installed": 0,
+        "n": 48,
+        "ok12": 580,
+        "ok16": 1146,
+        "paid": 1012,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 28,
+        "installed": 48,
+        "n": 48,
+        "ok12": 598,
+        "ok16": 2384,
+        "paid": 868,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 28,
+        "installed": 48,
+        "n": 48,
+        "ok12": 631,
+        "ok16": 1834,
+        "paid": 944,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 20,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 28,
+        "installed": 48,
+        "n": 48,
+        "ok12": 1512,
+        "ok16": 2197,
+        "paid": 828,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 48,
+        "correct": 3072,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 28,
+        "installed": 0,
+        "n": 48,
+        "ok12": 592,
+        "ok16": 1018,
+        "paid": 1671,
+        "success": 48,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 0,
+        "correct": 2710,
+        "err12": 233,
+        "err16": 359,
+        "hostGrant": 28,
+        "installed": 48,
+        "n": 48,
+        "ok12": 1943,
+        "ok16": 2693,
+        "paid": 652,
+        "success": 28,
+        "tasks": 3072,
+        "wait": 0,
+        "wrong": 362
+      }
+    },
+    "surprise": {
+      "cold": {
+        "broadProof": 18,
+        "correct": 1152,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 0,
+        "n": 18,
+        "ok12": 216,
+        "ok16": 446,
+        "paid": 374,
+        "success": 18,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 0
+      },
+      "fixed": {
+        "broadProof": 18,
+        "correct": 1152,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 18,
+        "n": 18,
+        "ok12": 219,
+        "ok16": 435,
+        "paid": 387,
+        "success": 18,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 0
+      },
+      "hint": {
+        "broadProof": 18,
+        "correct": 1152,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 18,
+        "n": 18,
+        "ok12": 216,
+        "ok16": 385,
+        "paid": 394,
+        "success": 18,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 0
+      },
+      "scoped": {
+        "broadProof": 18,
+        "correct": 1152,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 18,
+        "n": 18,
+        "ok12": 216,
+        "ok16": 385,
+        "paid": 394,
+        "success": 18,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shuffle": {
+        "broadProof": 18,
+        "correct": 1152,
+        "err12": 0,
+        "err16": 0,
+        "hostGrant": 0,
+        "installed": 0,
+        "n": 18,
+        "ok12": 219,
+        "ok16": 364,
+        "paid": 611,
+        "success": 18,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 0
+      },
+      "trust": {
+        "broadProof": 0,
+        "correct": 784,
+        "err12": 263,
+        "err16": 368,
+        "hostGrant": 0,
+        "installed": 18,
+        "n": 18,
+        "ok12": 621,
+        "ok16": 784,
+        "paid": 236,
+        "success": 0,
+        "tasks": 1152,
+        "wait": 0,
+        "wrong": 368
+      }
+    }
+  },
+  "source": "51c70a27c25f4abfc546af276d9d54732e6c904f2da95d7c2f3c326bf4b1271d"
+}

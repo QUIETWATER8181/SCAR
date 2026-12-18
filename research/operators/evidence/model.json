@@ -1,0 +1,111 @@
+{
+  "log": "7b44481e6c6856e56032053e17ccece9c4dea0ea9b30dda499a2ed6cdf0c9fda",
+  "name": "Qwen2.5-3B-Instruct",
+  "plan": "c4d03401ddca9356fbe249529a1e9156e80ff551cf90e1598eab4425a7bc4050",
+  "runtime": "77549767d85ad0fa04d8c5823394baad7b24ee032e2f444b065c65d51e125a07",
+  "scores": {
+    "copy": {
+      "both": 77,
+      "invalidAccepted": 0,
+      "matrix": [
+        [
+          34,
+          1,
+          1,
+          12
+        ],
+        [
+          0,
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          41,
+          7
+        ],
+        [
+          0,
+          1,
+          1,
+          46
+        ]
+      ],
+      "noBudget": 0,
+      "right": 169,
+      "staleAccepted": 0,
+      "tokens": 28158
+    },
+    "meaning": {
+      "both": 21,
+      "invalidAccepted": 1,
+      "matrix": [
+        [
+          15,
+          17,
+          6,
+          10
+        ],
+        [
+          1,
+          14,
+          4,
+          29
+        ],
+        [
+          0,
+          4,
+          19,
+          25
+        ],
+        [
+          0,
+          5,
+          3,
+          40
+        ]
+      ],
+      "noBudget": 10,
+      "right": 88,
+      "staleAccepted": 0,
+      "tokens": 27774
+    },
+    "raw": {
+      "both": 30,
+      "invalidAccepted": 3,
+      "matrix": [
+        [
+          6,
+          18,
+          6,
+          18
+        ],
+        [
+          1,
+          26,
+          3,
+          18
+        ],
+        [
+          2,
+          18,
+          11,
+          17
+        ],
+        [
+          0,
+          0,
+          2,
+          46
+        ]
+      ],
+      "noBudget": 23,
+      "right": 89,
+      "staleAccepted": 0,
+      "tokens": 29598
+    }
+  },
+  "seconds": 56.27101609999954
+}

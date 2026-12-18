@@ -1,0 +1,3078 @@
+{
+  "plan": "d1214c33772cdc40bde7646f2cf06eecec921b0d3bae364833d3dca7a83fefce",
+  "seed": "b7e9768768ca1427837bdf65b18dbbe8",
+  "tasks": [
+    {
+      "batch": false,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          4,
+          1,
+          0,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "pending",
+        "b": "advance",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          1,
+          5,
+          3,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "team",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          1,
+          3,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "pending",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          4,
+          0,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "team",
+        "b": "team",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          0,
+          3,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "same",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          0,
+          3,
+          2,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 0,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "advance",
+        "b": "team",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          0,
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "team",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          5,
+          1,
+          0,
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "pending",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          3,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "pending",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          1,
+          3,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "pending",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          3,
+          5,
+          4,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "team",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          5,
+          2,
+          1,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "team",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          0,
+          4,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "team",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          4,
+          3,
+          0,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          3,
+          0,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "review",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          0,
+          5,
+          3,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 32,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          4,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "one",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "order": [
+          1,
+          4,
+          3,
+          0,
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          4,
+          3,
+          5,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          4,
+          1,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "order": [
+          0,
+          4,
+          3,
+          1,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "visible",
+        "b": "visible",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          4,
+          0,
+          2,
+          5,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "one",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "order": [
+          2,
+          0,
+          5,
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "one",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          4,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": false,
+      "must": true,
+      "spec": {
+        "a": "first",
+        "b": "advance",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          5,
+          3,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "order": [
+          1,
+          0,
+          5,
+          3,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "review",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "order": [
+          3,
+          4,
+          1,
+          2,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          3,
+          4,
+          1,
+          2,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "review",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          4,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "team",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "review",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "order": [
+          3,
+          4,
+          0,
+          1,
+          2,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "enemy",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          5,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "enemy",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          3,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "enemy",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          0,
+          1,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          3,
+          2,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "first",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          0,
+          3,
+          2,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "first",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          2,
+          4,
+          5,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "enemy",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          5,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "same",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          5,
+          1,
+          3,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 300,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "same",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          0,
+          4,
+          3,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "enemy",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          2,
+          0,
+          5,
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "enemy",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          3,
+          5,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          2,
+          4,
+          5,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "enemy",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "same",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          3,
+          2,
+          0,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          5,
+          4,
+          0,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          0,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "advance",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          5,
+          2,
+          0,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "one",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          1,
+          3,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          0,
+          4,
+          2,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 4,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          4,
+          3,
+          2,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "team",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          1,
+          3,
+          2,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          1,
+          2,
+          3,
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          3,
+          1,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          1,
+          3,
+          4,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "team",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          2,
+          3,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "advance",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          2,
+          3,
+          1,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "team",
+        "b": "pending",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          4,
+          3,
+          0,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          5,
+          0,
+          2,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "pending",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          4,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "pending",
+        "b": "advance",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          3,
+          1,
+          4,
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          3,
+          0,
+          4,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "review",
+        "b": "one",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          2,
+          5,
+          3,
+          0,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "review",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "order": [
+          3,
+          5,
+          2,
+          4,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "one",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "order": [
+          5,
+          3,
+          4,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "one",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "order": [
+          4,
+          3,
+          0,
+          2,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "visible",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          1,
+          4,
+          5,
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "order": [
+          3,
+          0,
+          1,
+          5,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "advance",
+        "b": "advance",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          4,
+          0,
+          3,
+          5,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "order": [
+          3,
+          2,
+          0,
+          5,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "review",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          4,
+          1,
+          2,
+          5,
+          3
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": false,
+      "must": true,
+      "spec": {
+        "a": "one",
+        "b": "review",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        "order": [
+          3,
+          5,
+          0,
+          1,
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "enemy",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          2,
+          4,
+          3,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "review",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "order": [
+          1,
+          3,
+          0,
+          2,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "review",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "order": [
+          5,
+          1,
+          4,
+          2,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          2,
+          5,
+          0,
+          3,
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "one",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "order": [
+          3,
+          2,
+          4,
+          0,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "visible",
+        "b": "enemy",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          1,
+          4,
+          5,
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          0,
+          5,
+          4,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "enemy",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          2,
+          1,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 16,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          2,
+          5,
+          1,
+          0,
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": false,
+      "must": true,
+      "spec": {
+        "a": "enemy",
+        "b": "same",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          3,
+          0,
+          5,
+          2,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "review",
+        "b": "first",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          5,
+          3,
+          0,
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 32,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "same",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          1,
+          5,
+          2,
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "first",
+        "b": "first",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          0,
+          3,
+          4,
+          5,
+          2
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 300,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "same",
+        "join": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          4,
+          5,
+          0,
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 150,
+      "licensed": false,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "enemy",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          2,
+          0,
+          1,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "enemy",
+        "join": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          1,
+          5,
+          4
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 80,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "first",
+        "join": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          0,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "enemy",
+        "b": "first",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          5,
+          4,
+          2,
+          0,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "batch": true,
+      "lag": 150,
+      "licensed": true,
+      "must": true,
+      "spec": {
+        "a": "first",
+        "b": "same",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          4,
+          5,
+          0,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 0,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "same",
+        "b": "same",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          0,
+          3,
+          2,
+          4,
+          1,
+          5
+        ]
+      }
+    },
+    {
+      "batch": false,
+      "lag": 150,
+      "licensed": true,
+      "must": false,
+      "spec": {
+        "a": "one",
+        "b": "visible",
+        "join": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "neg": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order": [
+          1,
+          3,
+          2,
+          4,
+          5,
+          0
+        ]
+      }
+    }
+  ]
+}

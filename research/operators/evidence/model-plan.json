@@ -1,0 +1,15 @@
+{
+  "code": {
+    "model41.py": "b101311d05485a618790cf4e24f0eb44d0eff975402a42d2935d87d804b956cc"
+  },
+  "driver": "d6cf77d6efffcb9a6fceb331d1730b202f752cdda140d57f13abf0aeb895f504",
+  "hash": "f95680cf48b05865e5e5618855cffcbaa9ab1f0611ed2ac3454f7d37a3f65c14",
+  "note": "96 synthetic policy conditions on 96 real-function pairings, two balanced orders. Permission flags supplied independently. No host action is dispatched.",
+  "source": "4b633e22e4e4bf07a4cae9b8e2713939cab408926617d81f5691c7de36d525ef",
+  "views": [
+    "raw",
+    "meaning",
+    "copy"
+  ],
+  "weight": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+}

@@ -1,0 +1,457 @@
+{
+  "differences": [
+    0,
+    0,
+    0,
+    -1,
+    -2,
+    -4,
+    -4,
+    -1,
+    0,
+    -3,
+    -4,
+    -1,
+    -5,
+    -4,
+    -2,
+    -3,
+    -1,
+    0,
+    -3,
+    -4,
+    -2,
+    -4,
+    -4,
+    -4,
+    2,
+    1,
+    1,
+    0,
+    -2,
+    -5,
+    -5,
+    -4,
+    1,
+    -2,
+    -7,
+    -4,
+    -2,
+    -6,
+    -3,
+    -10,
+    -5,
+    2,
+    1,
+    -6,
+    11,
+    -6,
+    8,
+    -5,
+    4,
+    0,
+    0,
+    -1,
+    0,
+    -2,
+    -3,
+    -4,
+    -1,
+    -5,
+    4,
+    1,
+    -4,
+    -6,
+    -2,
+    3,
+    -1,
+    -2,
+    0,
+    0,
+    -2,
+    -4,
+    -4,
+    1,
+    0,
+    2,
+    0,
+    3,
+    1,
+    -1,
+    -4,
+    -1,
+    -1,
+    -4,
+    -5,
+    -4,
+    -4,
+    -2,
+    -3,
+    1,
+    -1,
+    0,
+    -4,
+    -4,
+    -3,
+    -4,
+    -3,
+    6
+  ],
+  "events": [
+    [
+      3,
+      "promote",
+      47,
+      2
+    ],
+    [
+      4,
+      "promote",
+      14,
+      2
+    ],
+    [
+      4,
+      "promote",
+      23,
+      2
+    ],
+    [
+      23,
+      "retire",
+      14,
+      1
+    ],
+    [
+      23,
+      "promote",
+      14,
+      2
+    ],
+    [
+      27,
+      "promote",
+      2,
+      2
+    ],
+    [
+      27,
+      "retire",
+      14,
+      2
+    ],
+    [
+      30,
+      "retire",
+      23,
+      2
+    ],
+    [
+      30,
+      "promote",
+      127,
+      2
+    ],
+    [
+      31,
+      "retire",
+      47,
+      1
+    ],
+    [
+      41,
+      "retire",
+      127,
+      1
+    ],
+    [
+      50,
+      "promote",
+      107,
+      2
+    ],
+    [
+      53,
+      "promote",
+      62,
+      2
+    ],
+    [
+      54,
+      "retire",
+      2,
+      2
+    ],
+    [
+      54,
+      "promote",
+      41,
+      2
+    ],
+    [
+      60,
+      "retire",
+      62,
+      1
+    ],
+    [
+      65,
+      "promote",
+      26,
+      2
+    ],
+    [
+      74,
+      "promote",
+      23,
+      2
+    ],
+    [
+      74,
+      "retire",
+      41,
+      2
+    ],
+    [
+      76,
+      "retire",
+      26,
+      2
+    ],
+    [
+      76,
+      "promote",
+      47,
+      2
+    ],
+    [
+      77,
+      "promote",
+      26,
+      2
+    ],
+    [
+      77,
+      "retire",
+      107,
+      1
+    ],
+    [
+      77,
+      "promote",
+      14,
+      2
+    ],
+    [
+      77,
+      "retire",
+      26,
+      2
+    ],
+    [
+      94,
+      "retire",
+      14,
+      1
+    ],
+    [
+      94,
+      "promote",
+      14,
+      2
+    ],
+    [
+      95,
+      "retire",
+      14,
+      1
+    ],
+    [
+      96,
+      "promote",
+      14,
+      2
+    ]
+  ],
+  "groups": {
+    "all": {
+      "cold": {
+        "calls": 2176,
+        "inferred": 3968,
+        "rows": 96,
+        "tasks": 6144,
+        "templates": 96
+      },
+      "direct": {
+        "calls": 6144,
+        "inferred": 0,
+        "rows": 96,
+        "tasks": 6144,
+        "templates": 0
+      },
+      "hint": {
+        "calls": 2012,
+        "inferred": 4132,
+        "rows": 96,
+        "tasks": 6144,
+        "templates": 96
+      },
+      "price": {
+        "calls": 6144,
+        "inferred": 0,
+        "rows": 96,
+        "tasks": 6144,
+        "templates": 0
+      }
+    },
+    "phase0": {
+      "cold": {
+        "calls": 502,
+        "inferred": 1034,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "direct": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      },
+      "hint": {
+        "calls": 446,
+        "inferred": 1090,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "price": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      }
+    },
+    "phase1": {
+      "cold": {
+        "calls": 684,
+        "inferred": 852,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "direct": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      },
+      "hint": {
+        "calls": 639,
+        "inferred": 897,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "price": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      }
+    },
+    "phase2": {
+      "cold": {
+        "calls": 491,
+        "inferred": 1045,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "direct": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      },
+      "hint": {
+        "calls": 463,
+        "inferred": 1073,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "price": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      }
+    },
+    "phase3": {
+      "cold": {
+        "calls": 499,
+        "inferred": 1037,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "direct": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      },
+      "hint": {
+        "calls": 464,
+        "inferred": 1072,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 24
+      },
+      "price": {
+        "calls": 1536,
+        "inferred": 0,
+        "rows": 24,
+        "tasks": 1536,
+        "templates": 0
+      }
+    }
+  },
+  "log": "dd63bd412ac77e20d6b71e9a81934fa4892f14e99230e891c31221870fbd0633",
+  "losses": 18,
+  "medianMs": {
+    "batch": 0.723099998140242,
+    "cold": 270.57910000075935,
+    "direct": 17.537899999297224,
+    "hint": 392.716800000926
+  },
+  "meta": {
+    "hashes": {
+      "chat": "1d10b287489ce0a46f7368b994f2f05163909a0f5da6ac7471e9fca1283dbfc8",
+      "collision": "b03060512699fbae81641672668a5ae0afd7a91995075847331fdd52f25d8c73",
+      "export": "4012e401a997a9afb4137055478ca90b0616a97ec771a73545aebe4a360821e4",
+      "notes": "bfbc339fb1c5cc54e500d86dbbd10560c7b7ce4258260af963d968c22b45c2d4",
+      "publish": "cc8fb88581736aa389f5de7df7ecc7caa73c639bdaabdceaa395c305677f1c6c",
+      "rules": "c440b7f4301358759e99d822cec862d9135f27bec83d66da5e807672cdc16432",
+      "stage": "2035eb28cd28d30ef452012427ffdadb3f469dc62a22d0a14fb577bea6e31ed5"
+    },
+    "version": "v24.19.0"
+  },
+  "source": "7870cc2b63c9460d4e39a679037275d9b15bb3573f7a2a0c781ba87c0fcc1987",
+  "ties": 14,
+  "totalMs": {
+    "batch": 71.72839998747804,
+    "cold": 27484.96000000523,
+    "direct": 1674.273099994025,
+    "hint": 39080.93399999052
+  },
+  "wins": 64
+}

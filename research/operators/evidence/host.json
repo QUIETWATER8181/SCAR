@@ -1,0 +1,1252 @@
+{
+  "bytask": [
+    {
+      "at3": 81,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -1
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 18,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "export",
+        0
+      ]
+    },
+    {
+      "at3": 81,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -1
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 14,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "notes",
+        0
+      ]
+    },
+    {
+      "at3": 78,
+      "chosen": [
+        "plane",
+        0,
+        -1,
+        0
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 19,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "publish",
+        0
+      ]
+    },
+    {
+      "at3": 78,
+      "chosen": [
+        "plane",
+        0,
+        -1,
+        0
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "stage",
+        0
+      ]
+    },
+    {
+      "at3": 78,
+      "chosen": [
+        "plane",
+        0,
+        -1,
+        0
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 19,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "rhythm",
+        0
+      ]
+    },
+    {
+      "at3": 81,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -1
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 16,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "wreck",
+        -1
+      ]
+    },
+    {
+      "at3": 95,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -2
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 17,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 97,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1823
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "boss",
+        2
+      ]
+    },
+    {
+      "at3": 78,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -3
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 13,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 177,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1743
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "boss",
+        3
+      ]
+    },
+    {
+      "at3": 163,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -4
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 14,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 411,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1509
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "boss",
+        4
+      ]
+    },
+    {
+      "at3": 163,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -5
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 773,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1147
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "boss",
+        5
+      ]
+    },
+    {
+      "at3": 95,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -2
+      ],
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1920,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 107,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1813
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "combo",
+        100
+      ]
+    },
+    {
+      "at3": 0,
+      "chosen": null,
+      "hits": {
+        "edge": 0,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "agreement": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "edge": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        }
+      },
+      "survivors": 0,
+      "task": [
+        "combo",
+        2
+      ]
+    },
+    {
+      "at3": 95,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -2
+      ],
+      "hits": {
+        "edge": 4,
+        "ordinary": 1
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1900,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 20
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1900,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 20
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 17,
+          "rejected": 0,
+          "right": 1900,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 20
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 125,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1795
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "combo",
+        4
+      ]
+    },
+    {
+      "at3": 95,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -2
+      ],
+      "hits": {
+        "edge": 2,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1915,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 5
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1915,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 5
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1915,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 5
+        },
+        "random": {
+          "calls": 17,
+          "rejected": 0,
+          "right": 1915,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 5
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 113,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1807
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "combo",
+        8
+      ]
+    },
+    {
+      "at3": 81,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -1
+      ],
+      "hits": {
+        "edge": 2,
+        "ordinary": 0
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1917,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 3
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1917,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 3
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 0,
+          "right": 1917,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 3
+        },
+        "random": {
+          "calls": 16,
+          "rejected": 0,
+          "right": 1917,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 3
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1917,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 3
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "wreck",
+        3
+      ]
+    },
+    {
+      "at3": 81,
+      "chosen": [
+        "plane",
+        1,
+        0,
+        -1
+      ],
+      "hits": {
+        "edge": 1,
+        "ordinary": 1
+      },
+      "scores": {
+        "active": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1919,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1
+        },
+        "agreement": {
+          "calls": 15,
+          "rejected": 0,
+          "right": 1919,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1
+        },
+        "edge": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "ordinary": {
+          "calls": 39,
+          "rejected": 1,
+          "right": 0,
+          "tasks": 1920,
+          "wait": 1920,
+          "wrong": 0
+        },
+        "random": {
+          "calls": 22,
+          "rejected": 0,
+          "right": 1919,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1
+        },
+        "shortest": {
+          "calls": 8,
+          "rejected": 0,
+          "right": 1919,
+          "tasks": 1920,
+          "wait": 0,
+          "wrong": 1
+        }
+      },
+      "survivors": 1,
+      "task": [
+        "wreck",
+        11
+      ]
+    }
+  ],
+  "log": "6d89cfe35dd1703349af66cd751dec9ae5f18f46601c21a1a186c4dedc3eae03",
+  "meta": {
+    "hashes": {
+      "collision": "b03060512699fbae81641672668a5ae0afd7a91995075847331fdd52f25d8c73",
+      "export": "4012e401a997a9afb4137055478ca90b0616a97ec771a73545aebe4a360821e4",
+      "notes": "bfbc339fb1c5cc54e500d86dbbd10560c7b7ce4258260af963d968c22b45c2d4",
+      "publish": "cc8fb88581736aa389f5de7df7ecc7caa73c639bdaabdceaa395c305677f1c6c",
+      "rules": "c440b7f4301358759e99d822cec862d9135f27bec83d66da5e807672cdc16432",
+      "stage": "2035eb28cd28d30ef452012427ffdadb3f469dc62a22d0a14fb577bea6e31ed5"
+    },
+    "version": "v24.19.0"
+  },
+  "source": "84a69f9357d0992f6ab66f0eddb3ab7f3352160ec4c2e8416e9fd345b76a2108",
+  "summary": {
+    "all": {
+      "active": {
+        "calls": 233,
+        "rejected": 1,
+        "right": 28771,
+        "tasks": 30720,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "agreement": {
+        "calls": 233,
+        "rejected": 1,
+        "right": 28771,
+        "tasks": 30720,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "edge": {
+        "calls": 593,
+        "rejected": 5,
+        "right": 21120,
+        "tasks": 30720,
+        "wait": 9600,
+        "wrong": 0
+      },
+      "ordinary": {
+        "calls": 593,
+        "rejected": 3,
+        "right": 24952,
+        "tasks": 30720,
+        "wait": 5760,
+        "wrong": 8
+      },
+      "random": {
+        "calls": 255,
+        "rejected": 1,
+        "right": 28771,
+        "tasks": 30720,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "shortest": {
+        "calls": 128,
+        "rejected": 1,
+        "right": 17159,
+        "tasks": 30720,
+        "wait": 1920,
+        "wrong": 11641
+      }
+    },
+    "in": {
+      "active": {
+        "calls": 165,
+        "rejected": 0,
+        "right": 21120,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 0
+      },
+      "agreement": {
+        "calls": 165,
+        "rejected": 0,
+        "right": 21120,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 0
+      },
+      "edge": {
+        "calls": 429,
+        "rejected": 0,
+        "right": 21120,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 0
+      },
+      "ordinary": {
+        "calls": 429,
+        "rejected": 0,
+        "right": 21120,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 175,
+        "rejected": 0,
+        "right": 21120,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 0
+      },
+      "shortest": {
+        "calls": 88,
+        "rejected": 0,
+        "right": 13085,
+        "tasks": 21120,
+        "wait": 0,
+        "wrong": 8035
+      }
+    },
+    "out": {
+      "active": {
+        "calls": 68,
+        "rejected": 1,
+        "right": 7651,
+        "tasks": 9600,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "agreement": {
+        "calls": 68,
+        "rejected": 1,
+        "right": 7651,
+        "tasks": 9600,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "edge": {
+        "calls": 164,
+        "rejected": 5,
+        "right": 0,
+        "tasks": 9600,
+        "wait": 9600,
+        "wrong": 0
+      },
+      "ordinary": {
+        "calls": 164,
+        "rejected": 3,
+        "right": 3832,
+        "tasks": 9600,
+        "wait": 5760,
+        "wrong": 8
+      },
+      "random": {
+        "calls": 80,
+        "rejected": 1,
+        "right": 7651,
+        "tasks": 9600,
+        "wait": 1920,
+        "wrong": 29
+      },
+      "shortest": {
+        "calls": 40,
+        "rejected": 1,
+        "right": 4074,
+        "tasks": 9600,
+        "wait": 1920,
+        "wrong": 3606
+      }
+    }
+  }
+}

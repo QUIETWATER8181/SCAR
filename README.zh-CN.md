@@ -1,6 +1,6 @@
 # SCAR · 状态收敛与残留
 
-[打开离线演示](demo/scar-lab.html) · [从实例开始](examples/README.md) · [实验数据与反例](BENCHMARK.md) · [English](README.md)
+[打开离线演示](demo/scar-lab.html) · [从实例开始](examples/README.md) · [实验数据与反例](BENCHMARK.md) · [English](README.md) · [运算发现实验与复验](research/)
 
 SCAR 面向把 AI 接进现有工具的开发者。它把三个问题连起来处理。
 

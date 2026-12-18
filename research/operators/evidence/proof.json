@@ -1,0 +1,4755 @@
+{
+  "details": [
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 0,
+      "oldErrors": 0,
+      "random": {
+        "asked": 86,
+        "conditionallyInferred": 4010,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 86,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 1,
+      "oldErrors": 0,
+      "random": {
+        "asked": 155,
+        "conditionallyInferred": 3941,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 155,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 2,
+      "oldErrors": 0,
+      "random": {
+        "asked": 151,
+        "conditionallyInferred": 3945,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 151,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 3,
+      "oldErrors": 0,
+      "random": {
+        "asked": 160,
+        "conditionallyInferred": 3936,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 160,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 4,
+      "oldErrors": 0,
+      "random": {
+        "asked": 123,
+        "conditionallyInferred": 3973,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 123,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 1,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 5,
+      "oldErrors": 0,
+      "random": {
+        "asked": 147,
+        "conditionallyInferred": 3949,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 147,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 80,
+        "conditionallyInferred": 4016,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 80,
+        "wrong": 0
+      },
+      "id": 6,
+      "oldErrors": 0,
+      "random": {
+        "asked": 249,
+        "conditionallyInferred": 3847,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 249,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 78,
+        "conditionallyInferred": 4018,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 78,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 288,
+        "conditionallyInferred": 3808,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 286,
+        "max": 66,
+        "measuredOnly": 0,
+        "min": 220,
+        "runs": 1,
+        "verified": 288,
+        "wrong": 0
+      },
+      "id": 7,
+      "oldErrors": 0,
+      "random": {
+        "asked": 450,
+        "conditionallyInferred": 3646,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 286,
+        "max": 66,
+        "measuredOnly": 0,
+        "min": 220,
+        "runs": 1,
+        "verified": 450,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 286,
+        "conditionallyInferred": 3810,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 286,
+        "max": 66,
+        "measuredOnly": 0,
+        "min": 220,
+        "runs": 1,
+        "verified": 286,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 717,
+        "conditionallyInferred": 3379,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 715,
+        "max": 220,
+        "measuredOnly": 0,
+        "min": 495,
+        "runs": 1,
+        "verified": 717,
+        "wrong": 0
+      },
+      "id": 8,
+      "oldErrors": 0,
+      "random": {
+        "asked": 877,
+        "conditionallyInferred": 3219,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 715,
+        "max": 220,
+        "measuredOnly": 0,
+        "min": 495,
+        "runs": 1,
+        "verified": 877,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 715,
+        "conditionallyInferred": 3381,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 715,
+        "max": 220,
+        "measuredOnly": 0,
+        "min": 495,
+        "runs": 1,
+        "verified": 715,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 1289,
+        "conditionallyInferred": 2807,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 1287,
+        "max": 495,
+        "measuredOnly": 0,
+        "min": 792,
+        "runs": 1,
+        "verified": 1289,
+        "wrong": 0
+      },
+      "id": 9,
+      "oldErrors": 0,
+      "random": {
+        "asked": 1479,
+        "conditionallyInferred": 2617,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 1287,
+        "max": 495,
+        "measuredOnly": 0,
+        "min": 792,
+        "runs": 1,
+        "verified": 1479,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 1287,
+        "conditionallyInferred": 2809,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 1287,
+        "max": 495,
+        "measuredOnly": 0,
+        "min": 792,
+        "runs": 1,
+        "verified": 1287,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 80,
+        "conditionallyInferred": 4016,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 80,
+        "wrong": 0
+      },
+      "id": 10,
+      "oldErrors": 0,
+      "random": {
+        "asked": 230,
+        "conditionallyInferred": 3866,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 230,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 78,
+        "conditionallyInferred": 4018,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 12,
+        "measuredOnly": 0,
+        "min": 66,
+        "runs": 1,
+        "verified": 78,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 377,
+        "conditionallyInferred": 3719,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 38,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 377,
+        "wrong": 0
+      },
+      "id": 11,
+      "oldErrors": null,
+      "random": {
+        "asked": 261,
+        "conditionallyInferred": 3835,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 38,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 261,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 151,
+        "conditionallyInferred": 3945,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 38,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 151,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          2,
+          6,
+          10
+        ],
+        [
+          3,
+          7,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 74,
+        "conditionallyInferred": 4022,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 58,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 54,
+        "runs": 1,
+        "verified": 74,
+        "wrong": 0
+      },
+      "id": 12,
+      "oldErrors": 16,
+      "random": {
+        "asked": 242,
+        "conditionallyInferred": 3854,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 58,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 54,
+        "runs": 1,
+        "verified": 242,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 71,
+        "conditionallyInferred": 4025,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 58,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 54,
+        "runs": 1,
+        "verified": 71,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 74,
+        "conditionallyInferred": 4022,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 70,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 62,
+        "runs": 1,
+        "verified": 74,
+        "wrong": 0
+      },
+      "id": 13,
+      "oldErrors": 4,
+      "random": {
+        "asked": 222,
+        "conditionallyInferred": 3874,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 70,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 62,
+        "runs": 1,
+        "verified": 222,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 71,
+        "conditionallyInferred": 4025,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 70,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 62,
+        "runs": 1,
+        "verified": 71,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          3
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 14,
+      "oldErrors": 1,
+      "random": {
+        "asked": 154,
+        "conditionallyInferred": 3942,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 154,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 12,
+        "conditionallyInferred": 4084,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 12,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 43,
+        "conditionallyInferred": 4053,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 43,
+        "wrong": 0
+      },
+      "id": 15,
+      "oldErrors": 1,
+      "random": {
+        "asked": 161,
+        "conditionallyInferred": 3935,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 161,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 13,
+        "conditionallyInferred": 4083,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 13,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          4,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 831,
+        "conditionallyInferred": 3265,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 26,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 24,
+        "runs": 1,
+        "verified": 831,
+        "wrong": 0
+      },
+      "id": 16,
+      "oldErrors": null,
+      "random": {
+        "asked": 273,
+        "conditionallyInferred": 3823,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 26,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 24,
+        "runs": 1,
+        "verified": 273,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 329,
+        "conditionallyInferred": 3767,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 26,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 24,
+        "runs": 1,
+        "verified": 329,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          4,
+          10
+        ],
+        [
+          1,
+          3,
+          5,
+          8
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          7,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 161,
+        "conditionallyInferred": 3935,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 35,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 161,
+        "wrong": 0
+      },
+      "id": 17,
+      "oldErrors": null,
+      "random": {
+        "asked": 256,
+        "conditionallyInferred": 3840,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 35,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 256,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 158,
+        "conditionallyInferred": 3938,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 35,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 158,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          3,
+          5,
+          6,
+          7,
+          8
+        ],
+        [
+          2,
+          10
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 878,
+        "conditionallyInferred": 3218,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 31,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 878,
+        "wrong": 0
+      },
+      "id": 18,
+      "oldErrors": null,
+      "random": {
+        "asked": 277,
+        "conditionallyInferred": 3819,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 31,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 277,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 295,
+        "conditionallyInferred": 3801,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 31,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 295,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          7,
+          9,
+          11
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 96,
+        "conditionallyInferred": 4000,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 48,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 44,
+        "runs": 1,
+        "verified": 96,
+        "wrong": 0
+      },
+      "id": 19,
+      "oldErrors": null,
+      "random": {
+        "asked": 249,
+        "conditionallyInferred": 3847,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 48,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 44,
+        "runs": 1,
+        "verified": 249,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 93,
+        "conditionallyInferred": 4003,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 48,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 44,
+        "runs": 1,
+        "verified": 93,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          5,
+          9
+        ],
+        [
+          3
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 189,
+        "conditionallyInferred": 3907,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 37,
+        "max": 5,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 189,
+        "wrong": 0
+      },
+      "id": 20,
+      "oldErrors": null,
+      "random": {
+        "asked": 344,
+        "conditionallyInferred": 3752,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 37,
+        "max": 5,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 344,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 134,
+        "conditionallyInferred": 3962,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 37,
+        "max": 5,
+        "measuredOnly": 0,
+        "min": 32,
+        "runs": 1,
+        "verified": 134,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          7,
+          11
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          5,
+          6,
+          8,
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 124,
+        "conditionallyInferred": 3972,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 44,
+        "max": 6,
+        "measuredOnly": 0,
+        "min": 38,
+        "runs": 1,
+        "verified": 124,
+        "wrong": 0
+      },
+      "id": 21,
+      "oldErrors": null,
+      "random": {
+        "asked": 309,
+        "conditionallyInferred": 3787,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 44,
+        "max": 6,
+        "measuredOnly": 0,
+        "min": 38,
+        "runs": 1,
+        "verified": 309,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 121,
+        "conditionallyInferred": 3975,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 44,
+        "max": 6,
+        "measuredOnly": 0,
+        "min": 38,
+        "runs": 1,
+        "verified": 121,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          7,
+          9
+        ],
+        [
+          1,
+          2,
+          3,
+          8,
+          10,
+          11
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 580,
+        "conditionallyInferred": 3516,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 580,
+        "wrong": 0
+      },
+      "id": 22,
+      "oldErrors": null,
+      "random": {
+        "asked": 230,
+        "conditionallyInferred": 3866,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 230,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 577,
+        "conditionallyInferred": 3519,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 577,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          7,
+          8,
+          10,
+          11
+        ],
+        [
+          2,
+          3,
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 578,
+        "conditionallyInferred": 3518,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 578,
+        "wrong": 0
+      },
+      "id": 23,
+      "oldErrors": null,
+      "random": {
+        "asked": 250,
+        "conditionallyInferred": 3846,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 250,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 575,
+        "conditionallyInferred": 3521,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 20,
+        "max": 2,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 575,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          7,
+          8
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 19,
+        "conditionallyInferred": 4077,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 10,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 9,
+        "runs": 1,
+        "verified": 19,
+        "wrong": 0
+      },
+      "id": 24,
+      "oldErrors": null,
+      "random": {
+        "asked": 170,
+        "conditionallyInferred": 3926,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 10,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 9,
+        "runs": 1,
+        "verified": 170,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 39,
+        "conditionallyInferred": 4057,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 10,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 9,
+        "runs": 1,
+        "verified": 39,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          3,
+          5,
+          6,
+          8,
+          9,
+          11
+        ],
+        [
+          2,
+          4,
+          7,
+          10
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 217,
+        "conditionallyInferred": 3879,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 36,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 217,
+        "wrong": 0
+      },
+      "id": 25,
+      "oldErrors": null,
+      "random": {
+        "asked": 284,
+        "conditionallyInferred": 3812,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 36,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 284,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 160,
+        "conditionallyInferred": 3936,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 36,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 28,
+        "runs": 1,
+        "verified": 160,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          7,
+          9,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 712,
+        "conditionallyInferred": 3384,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 84,
+        "max": 28,
+        "measuredOnly": 0,
+        "min": 56,
+        "runs": 1,
+        "verified": 712,
+        "wrong": 0
+      },
+      "id": 26,
+      "oldErrors": null,
+      "random": {
+        "asked": 550,
+        "conditionallyInferred": 3546,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 84,
+        "max": 28,
+        "measuredOnly": 0,
+        "min": 56,
+        "runs": 1,
+        "verified": 550,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 637,
+        "conditionallyInferred": 3459,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 84,
+        "max": 28,
+        "measuredOnly": 0,
+        "min": 56,
+        "runs": 1,
+        "verified": 637,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          3,
+          4,
+          8
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 993,
+        "conditionallyInferred": 3103,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 126,
+        "max": 56,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 1,
+        "verified": 993,
+        "wrong": 0
+      },
+      "id": 27,
+      "oldErrors": null,
+      "random": {
+        "asked": 705,
+        "conditionallyInferred": 3391,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 126,
+        "max": 56,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 1,
+        "verified": 705,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 1545,
+        "conditionallyInferred": 2551,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 126,
+        "max": 56,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 1,
+        "verified": 1545,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          10,
+          11
+        ],
+        [
+          4,
+          5,
+          8,
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 26,
+        "conditionallyInferred": 4070,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 26,
+        "wrong": 0
+      },
+      "id": 28,
+      "oldErrors": null,
+      "random": {
+        "asked": 155,
+        "conditionallyInferred": 3941,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 155,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 34,
+        "conditionallyInferred": 4062,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 34,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11
+        ],
+        [
+          1,
+          6,
+          8
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 108,
+        "conditionallyInferred": 3988,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 45,
+        "max": 9,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 108,
+        "wrong": 0
+      },
+      "id": 29,
+      "oldErrors": null,
+      "random": {
+        "asked": 336,
+        "conditionallyInferred": 3760,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 45,
+        "max": 9,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 336,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 105,
+        "conditionallyInferred": 3991,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 45,
+        "max": 9,
+        "measuredOnly": 0,
+        "min": 36,
+        "runs": 1,
+        "verified": 105,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          4,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 284,
+        "conditionallyInferred": 3812,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 165,
+        "max": 45,
+        "measuredOnly": 0,
+        "min": 120,
+        "runs": 1,
+        "verified": 284,
+        "wrong": 0
+      },
+      "id": 30,
+      "oldErrors": null,
+      "random": {
+        "asked": 532,
+        "conditionallyInferred": 3564,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 165,
+        "max": 45,
+        "measuredOnly": 0,
+        "min": 120,
+        "runs": 1,
+        "verified": 532,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 334,
+        "conditionallyInferred": 3762,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 165,
+        "max": 45,
+        "measuredOnly": 0,
+        "min": 120,
+        "runs": 1,
+        "verified": 334,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        [
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 737,
+        "conditionallyInferred": 3359,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 495,
+        "max": 165,
+        "measuredOnly": 0,
+        "min": 330,
+        "runs": 1,
+        "verified": 737,
+        "wrong": 0
+      },
+      "id": 31,
+      "oldErrors": null,
+      "random": {
+        "asked": 910,
+        "conditionallyInferred": 3186,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 495,
+        "max": 165,
+        "measuredOnly": 0,
+        "min": 330,
+        "runs": 1,
+        "verified": 910,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 782,
+        "conditionallyInferred": 3314,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 495,
+        "max": 165,
+        "measuredOnly": 0,
+        "min": 330,
+        "runs": 1,
+        "verified": 782,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 16,
+        "conditionallyInferred": 4080,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 16,
+        "wrong": 0
+      },
+      "id": 32,
+      "oldErrors": null,
+      "random": {
+        "asked": 205,
+        "conditionallyInferred": 3891,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 205,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 40,
+        "conditionallyInferred": 4056,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 40,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          3,
+          4,
+          8
+        ],
+        [
+          1,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 143,
+        "conditionallyInferred": 3953,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 143,
+        "wrong": 0
+      },
+      "id": 33,
+      "oldErrors": null,
+      "random": {
+        "asked": 203,
+        "conditionallyInferred": 3893,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 203,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 70,
+        "conditionallyInferred": 4026,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 70,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          11
+        ],
+        [
+          9
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 34,
+      "oldErrors": null,
+      "random": {
+        "asked": 125,
+        "conditionallyInferred": 3971,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 125,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 28,
+        "conditionallyInferred": 4068,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 28,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 35,
+      "oldErrors": null,
+      "random": {
+        "asked": 176,
+        "conditionallyInferred": 3920,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 176,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 33,
+        "conditionallyInferred": 4063,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 13,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 12,
+        "runs": 1,
+        "verified": 33,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          5,
+          6,
+          8,
+          10
+        ],
+        [
+          2,
+          3,
+          4,
+          7,
+          9,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 72,
+        "conditionallyInferred": 4024,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 7,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 1,
+        "verified": 72,
+        "wrong": 0
+      },
+      "id": 36,
+      "oldErrors": null,
+      "random": {
+        "asked": 151,
+        "conditionallyInferred": 3945,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 7,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 1,
+        "verified": 151,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 79,
+        "conditionallyInferred": 4017,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 7,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 1,
+        "verified": 79,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          6,
+          7,
+          10
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 26,
+        "conditionallyInferred": 4070,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 26,
+        "wrong": 0
+      },
+      "id": 37,
+      "oldErrors": null,
+      "random": {
+        "asked": 167,
+        "conditionallyInferred": 3929,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 167,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 53,
+        "conditionallyInferred": 4043,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 53,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          3
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 38,
+      "oldErrors": null,
+      "random": {
+        "asked": 207,
+        "conditionallyInferred": 3889,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 207,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 38,
+        "conditionallyInferred": 4058,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 38,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          2,
+          3,
+          4,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 143,
+        "conditionallyInferred": 3953,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 143,
+        "wrong": 0
+      },
+      "id": 39,
+      "oldErrors": null,
+      "random": {
+        "asked": 189,
+        "conditionallyInferred": 3907,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 189,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 42,
+        "conditionallyInferred": 4054,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 42,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 16,
+        "conditionallyInferred": 4080,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 16,
+        "wrong": 0
+      },
+      "id": 40,
+      "oldErrors": null,
+      "random": {
+        "asked": 178,
+        "conditionallyInferred": 3918,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 178,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 51,
+        "conditionallyInferred": 4045,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 51,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 31,
+        "conditionallyInferred": 4065,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 31,
+        "wrong": 0
+      },
+      "id": 41,
+      "oldErrors": null,
+      "random": {
+        "asked": 178,
+        "conditionallyInferred": 3918,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 178,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 28,
+        "conditionallyInferred": 4068,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 28,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          3,
+          5,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          2,
+          4,
+          6,
+          7
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 26,
+        "conditionallyInferred": 4070,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 26,
+        "wrong": 0
+      },
+      "id": 42,
+      "oldErrors": null,
+      "random": {
+        "asked": 176,
+        "conditionallyInferred": 3920,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 176,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 47,
+        "conditionallyInferred": 4049,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 9,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 8,
+        "runs": 1,
+        "verified": 47,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 16,
+        "conditionallyInferred": 4080,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 16,
+        "wrong": 0
+      },
+      "id": 43,
+      "oldErrors": null,
+      "random": {
+        "asked": 162,
+        "conditionallyInferred": 3934,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 162,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 35,
+        "conditionallyInferred": 4061,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 35,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ],
+        [
+          1,
+          3,
+          4,
+          10
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 873,
+        "conditionallyInferred": 3223,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 5,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 4,
+        "runs": 1,
+        "verified": 873,
+        "wrong": 0
+      },
+      "id": 44,
+      "oldErrors": null,
+      "random": {
+        "asked": 161,
+        "conditionallyInferred": 3935,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 5,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 4,
+        "runs": 1,
+        "verified": 161,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 261,
+        "conditionallyInferred": 3835,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 5,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 4,
+        "runs": 1,
+        "verified": 261,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          2,
+          3,
+          9,
+          11
+        ],
+        [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 61,
+        "conditionallyInferred": 4035,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 61,
+        "wrong": 0
+      },
+      "id": 45,
+      "oldErrors": null,
+      "random": {
+        "asked": 120,
+        "conditionallyInferred": 3976,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 120,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 57,
+        "conditionallyInferred": 4039,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 8,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 7,
+        "runs": 1,
+        "verified": 57,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 16,
+        "conditionallyInferred": 4080,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 16,
+        "wrong": 0
+      },
+      "id": 46,
+      "oldErrors": null,
+      "random": {
+        "asked": 196,
+        "conditionallyInferred": 3900,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 196,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 49,
+        "conditionallyInferred": 4047,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 11,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 10,
+        "runs": 1,
+        "verified": 49,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        [
+          4
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 15,
+        "conditionallyInferred": 4081,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 15,
+        "wrong": 0
+      },
+      "id": 47,
+      "oldErrors": null,
+      "random": {
+        "asked": 136,
+        "conditionallyInferred": 3960,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 136,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 27,
+        "conditionallyInferred": 4069,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "lower": 12,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 27,
+        "wrong": 0
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1322
+      },
+      "id": 48,
+      "oldErrors": null,
+      "random": {
+        "asked": 314,
+        "conditionallyInferred": 3782,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 132,
+        "max": 69,
+        "measuredOnly": 0,
+        "min": 63,
+        "runs": 1,
+        "verified": 314,
+        "wrong": 1488
+      },
+      "transfer": {
+        "asked": 251,
+        "conditionallyInferred": 3845,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 23,
+        "max": 5,
+        "measuredOnly": 0,
+        "min": 18,
+        "runs": 1,
+        "verified": 251,
+        "wrong": 2538
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 72,
+        "conditionallyInferred": 4024,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 7,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 1,
+        "verified": 72,
+        "wrong": 2342
+      },
+      "id": 49,
+      "oldErrors": null,
+      "random": {
+        "asked": 245,
+        "conditionallyInferred": 3851,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 130,
+        "max": 73,
+        "measuredOnly": 0,
+        "min": 57,
+        "runs": 1,
+        "verified": 245,
+        "wrong": 1694
+      },
+      "transfer": {
+        "asked": 140,
+        "conditionallyInferred": 3956,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 15,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 11,
+        "runs": 1,
+        "verified": 140,
+        "wrong": 2284
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1663
+      },
+      "id": 50,
+      "oldErrors": null,
+      "random": {
+        "asked": 292,
+        "conditionallyInferred": 3804,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 169,
+        "max": 88,
+        "measuredOnly": 0,
+        "min": 81,
+        "runs": 1,
+        "verified": 292,
+        "wrong": 1663
+      },
+      "transfer": {
+        "asked": 68,
+        "conditionallyInferred": 4028,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 26,
+        "max": 6,
+        "measuredOnly": 0,
+        "min": 20,
+        "runs": 1,
+        "verified": 68,
+        "wrong": 2395
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1706
+      },
+      "id": 51,
+      "oldErrors": null,
+      "random": {
+        "asked": 296,
+        "conditionallyInferred": 3800,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 181,
+        "max": 95,
+        "measuredOnly": 0,
+        "min": 86,
+        "runs": 1,
+        "verified": 296,
+        "wrong": 1740
+      },
+      "transfer": {
+        "asked": 151,
+        "conditionallyInferred": 3945,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 42,
+        "max": 7,
+        "measuredOnly": 0,
+        "min": 35,
+        "runs": 1,
+        "verified": 151,
+        "wrong": 2274
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1752
+      },
+      "id": 52,
+      "oldErrors": null,
+      "random": {
+        "asked": 260,
+        "conditionallyInferred": 3836,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 155,
+        "max": 84,
+        "measuredOnly": 0,
+        "min": 71,
+        "runs": 1,
+        "verified": 260,
+        "wrong": 1836
+      },
+      "transfer": {
+        "asked": 117,
+        "conditionallyInferred": 3979,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 36,
+        "max": 6,
+        "measuredOnly": 0,
+        "min": 30,
+        "runs": 1,
+        "verified": 117,
+        "wrong": 2264
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1964
+      },
+      "id": 53,
+      "oldErrors": null,
+      "random": {
+        "asked": 271,
+        "conditionallyInferred": 3825,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 183,
+        "max": 92,
+        "measuredOnly": 0,
+        "min": 91,
+        "runs": 1,
+        "verified": 271,
+        "wrong": 1970
+      },
+      "transfer": {
+        "asked": 92,
+        "conditionallyInferred": 4004,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 52,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 44,
+        "runs": 1,
+        "verified": 92,
+        "wrong": 2086
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1836
+      },
+      "id": 54,
+      "oldErrors": null,
+      "random": {
+        "asked": 204,
+        "conditionallyInferred": 3892,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 136,
+        "max": 69,
+        "measuredOnly": 0,
+        "min": 67,
+        "runs": 1,
+        "verified": 204,
+        "wrong": 1836
+      },
+      "transfer": {
+        "asked": 86,
+        "conditionallyInferred": 4010,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 23,
+        "max": 4,
+        "measuredOnly": 0,
+        "min": 19,
+        "runs": 1,
+        "verified": 86,
+        "wrong": 2190
+      }
+    },
+    {
+      "classes": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "direct": {
+        "asked": 4096,
+        "conditionallyInferred": 0,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 0,
+        "measuredOnly": 1,
+        "runs": 1,
+        "verified": 4096,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 4,
+        "conditionallyInferred": 4092,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 1,
+        "max": 1,
+        "measuredOnly": 0,
+        "min": 0,
+        "runs": 1,
+        "verified": 4,
+        "wrong": 1537
+      },
+      "id": 55,
+      "oldErrors": null,
+      "random": {
+        "asked": 223,
+        "conditionallyInferred": 3873,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 135,
+        "max": 66,
+        "measuredOnly": 0,
+        "min": 69,
+        "runs": 1,
+        "verified": 223,
+        "wrong": 1537
+      },
+      "transfer": {
+        "asked": 1034,
+        "conditionallyInferred": 3062,
+        "conflict": false,
+        "decisions": 4096,
+        "falseCertificate": 1,
+        "lower": 22,
+        "max": 3,
+        "measuredOnly": 0,
+        "min": 19,
+        "runs": 1,
+        "verified": 1034,
+        "wrong": 1537
+      }
+    }
+  ],
+  "elapsed": 10.937909500000387,
+  "log": "1a1d72218ee9c5887d397e8b7c1a489eb5b45df88fa6832d60c6c3925e6f3bc7",
+  "scores": {
+    "aliases": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 3437,
+        "conditionallyInferred": 29331,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 261,
+        "max": 27,
+        "measuredOnly": 0,
+        "min": 234,
+        "runs": 8,
+        "verified": 3437,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 2188,
+        "conditionallyInferred": 30580,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 261,
+        "max": 27,
+        "measuredOnly": 0,
+        "min": 234,
+        "runs": 8,
+        "verified": 2188,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 2282,
+        "conditionallyInferred": 30486,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 261,
+        "max": 27,
+        "measuredOnly": 0,
+        "min": 234,
+        "runs": 8,
+        "verified": 2282,
+        "wrong": 0
+      }
+    },
+    "obstacle": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 445,
+        "conditionallyInferred": 32323,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 81,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 73,
+        "runs": 8,
+        "verified": 445,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 1423,
+        "conditionallyInferred": 31345,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 81,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 73,
+        "runs": 8,
+        "verified": 1423,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 383,
+        "conditionallyInferred": 32385,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 81,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 73,
+        "runs": 8,
+        "verified": 383,
+        "wrong": 0
+      }
+    },
+    "original": {
+      "direct": {
+        "asked": 65536,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 65536,
+        "falseCertificate": 0,
+        "measuredOnly": 16,
+        "runs": 16,
+        "verified": 65536,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 3127,
+        "conditionallyInferred": 62409,
+        "conflict": 0,
+        "decisions": 65536,
+        "falseCertificate": 0,
+        "lower": 2712,
+        "max": 860,
+        "measuredOnly": 0,
+        "min": 1852,
+        "runs": 16,
+        "verified": 3127,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 5147,
+        "conditionallyInferred": 60389,
+        "conflict": 0,
+        "decisions": 65536,
+        "falseCertificate": 0,
+        "lower": 2712,
+        "max": 860,
+        "measuredOnly": 0,
+        "min": 1852,
+        "runs": 16,
+        "verified": 5147,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 2840,
+        "conditionallyInferred": 62696,
+        "conflict": 0,
+        "decisions": 65536,
+        "falseCertificate": 0,
+        "lower": 2712,
+        "max": 860,
+        "measuredOnly": 0,
+        "min": 1852,
+        "runs": 16,
+        "verified": 2840,
+        "wrong": 0
+      }
+    },
+    "outside": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 100,
+        "conditionallyInferred": 32668,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 14,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 8,
+        "verified": 100,
+        "wrong": 14122
+      },
+      "random": {
+        "asked": 2105,
+        "conditionallyInferred": 30663,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 1221,
+        "max": 636,
+        "measuredOnly": 0,
+        "min": 585,
+        "runs": 8,
+        "verified": 2105,
+        "wrong": 13764
+      },
+      "transfer": {
+        "asked": 1939,
+        "conditionallyInferred": 30829,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 239,
+        "max": 43,
+        "measuredOnly": 0,
+        "min": 196,
+        "runs": 8,
+        "verified": 1939,
+        "wrong": 17568
+      }
+    },
+    "priority": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 100,
+        "conditionallyInferred": 32668,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 14,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 6,
+        "runs": 8,
+        "verified": 100,
+        "wrong": 14122
+      },
+      "random": {
+        "asked": 2105,
+        "conditionallyInferred": 30663,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 1221,
+        "max": 636,
+        "measuredOnly": 0,
+        "min": 585,
+        "runs": 8,
+        "verified": 2105,
+        "wrong": 13764
+      },
+      "transfer": {
+        "asked": 1939,
+        "conditionallyInferred": 30829,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 8,
+        "lower": 239,
+        "max": 43,
+        "measuredOnly": 0,
+        "min": 196,
+        "runs": 8,
+        "verified": 1939,
+        "wrong": 17568
+      }
+    },
+    "quota": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 3096,
+        "conditionallyInferred": 29672,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 970,
+        "max": 313,
+        "measuredOnly": 0,
+        "min": 657,
+        "runs": 8,
+        "verified": 3096,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 3642,
+        "conditionallyInferred": 29126,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 970,
+        "max": 313,
+        "measuredOnly": 0,
+        "min": 657,
+        "runs": 8,
+        "verified": 3642,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 3636,
+        "conditionallyInferred": 29132,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 970,
+        "max": 313,
+        "measuredOnly": 0,
+        "min": 657,
+        "runs": 8,
+        "verified": 3636,
+        "wrong": 0
+      }
+    },
+    "review": {
+      "direct": {
+        "asked": 32768,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "measuredOnly": 8,
+        "runs": 8,
+        "verified": 32768,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 1054,
+        "conditionallyInferred": 31714,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 8,
+        "verified": 1054,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 1307,
+        "conditionallyInferred": 31461,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 8,
+        "verified": 1307,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 555,
+        "conditionallyInferred": 32213,
+        "conflict": 0,
+        "decisions": 32768,
+        "falseCertificate": 0,
+        "lower": 78,
+        "max": 8,
+        "measuredOnly": 0,
+        "min": 70,
+        "runs": 8,
+        "verified": 555,
+        "wrong": 0
+      }
+    },
+    "valid": {
+      "direct": {
+        "asked": 196608,
+        "conditionallyInferred": 0,
+        "conflict": 0,
+        "decisions": 196608,
+        "falseCertificate": 0,
+        "measuredOnly": 48,
+        "runs": 48,
+        "verified": 196608,
+        "wrong": 0
+      },
+      "guided": {
+        "asked": 11159,
+        "conditionallyInferred": 185449,
+        "conflict": 0,
+        "decisions": 196608,
+        "falseCertificate": 0,
+        "lower": 4102,
+        "max": 1216,
+        "measuredOnly": 0,
+        "min": 2886,
+        "runs": 48,
+        "verified": 11159,
+        "wrong": 0
+      },
+      "random": {
+        "asked": 13707,
+        "conditionallyInferred": 182901,
+        "conflict": 0,
+        "decisions": 196608,
+        "falseCertificate": 0,
+        "lower": 4102,
+        "max": 1216,
+        "measuredOnly": 0,
+        "min": 2886,
+        "runs": 48,
+        "verified": 13707,
+        "wrong": 0
+      },
+      "transfer": {
+        "asked": 9696,
+        "conditionallyInferred": 186912,
+        "conflict": 0,
+        "decisions": 196608,
+        "falseCertificate": 0,
+        "lower": 4102,
+        "max": 1216,
+        "measuredOnly": 0,
+        "min": 2886,
+        "runs": 48,
+        "verified": 9696,
+        "wrong": 0
+      }
+    }
+  },
+  "seed": "3e9c827f2927b91a4c7323efbb4fb642d0b0b5aedb990db405ead11bdfbafe26"
+}

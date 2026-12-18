@@ -1,0 +1,48 @@
+{
+  "log": "4bd765f27f4c3f851f5d9b46da16af8af668496c2897d2f776d7bf11061069ab",
+  "scores": {
+    "late": {
+      "built": 16,
+      "calls": 4224,
+      "issued": 0,
+      "items": 1920,
+      "oldWait": 0,
+      "oldWrong": 1248,
+      "operators": 16,
+      "rawWait": 0,
+      "rawWrong": 1248,
+      "runs": 16,
+      "wait": 1920,
+      "wrong": 0
+    },
+    "periodic": {
+      "built": 32,
+      "calls": 6722,
+      "issued": 3840,
+      "items": 3840,
+      "oldWait": 0,
+      "oldWrong": 1672,
+      "operators": 80,
+      "rawWait": 0,
+      "rawWrong": 0,
+      "runs": 32,
+      "wait": 0,
+      "wrong": 0
+    },
+    "prior": {
+      "built": 5,
+      "calls": 1920,
+      "issued": 0,
+      "items": 600,
+      "oldWait": 0,
+      "oldWrong": 347,
+      "operators": 10,
+      "rawWait": 0,
+      "rawWrong": 0,
+      "runs": 5,
+      "wait": 600,
+      "wrong": 0
+    }
+  },
+  "source": "744131e8bc89c46e58c0f98e49342e4f8803730dd0a8c6ada09df89f45fd5a54"
+}

@@ -1,0 +1,630 @@
+{
+  "algebra": {
+    "cells": 262144,
+    "tables": 180,
+    "three": 256
+  },
+  "checks": [
+    "broad proof",
+    "one call",
+    "no write",
+    "direct default",
+    "cheap",
+    "small",
+    "negative",
+    "non-finite",
+    "bool budget",
+    "duplicate target",
+    "invalid idx",
+    "zero",
+    "hard first",
+    "version",
+    "no revival version",
+    "branch",
+    "no revival branch",
+    "task",
+    "no revival task",
+    "source",
+    "no revival source",
+    "contract",
+    "no revival contract",
+    "bad seq2",
+    "bad seqTrue",
+    "bad feeFalse",
+    "bad idTrue",
+    "bad id3",
+    "bad bitTrue",
+    "bad bit-1",
+    "bad scopeNone",
+    "interrupted",
+    "inflight",
+    "book stores",
+    "book revoke",
+    "duplicate evidence",
+    "period bound",
+    "false structural premise"
+  ],
+  "mutations": 4132,
+  "negative": [
+    {
+      "fullCalls": 64,
+      "id": 0,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 1,
+      "mutations": 41,
+      "unseen": 41
+    },
+    {
+      "fullCalls": 64,
+      "id": 2,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 3,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 4,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 5,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 6,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 7,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 8,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 9,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 10,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 11,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 12,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 13,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 14,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 15,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 16,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 17,
+      "mutations": 33,
+      "unseen": 33
+    },
+    {
+      "fullCalls": 64,
+      "id": 18,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 19,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 20,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 21,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 22,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 23,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 24,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 25,
+      "mutations": 2,
+      "unseen": 2
+    },
+    {
+      "fullCalls": 64,
+      "id": 26,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 27,
+      "mutations": 20,
+      "unseen": 20
+    },
+    {
+      "fullCalls": 64,
+      "id": 28,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 29,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 30,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 31,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 32,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 33,
+      "mutations": 12,
+      "unseen": 12
+    },
+    {
+      "fullCalls": 64,
+      "id": 34,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 35,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 36,
+      "mutations": 11,
+      "unseen": 11
+    },
+    {
+      "fullCalls": 64,
+      "id": 37,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 38,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 39,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 40,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 41,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 42,
+      "mutations": 18,
+      "unseen": 18
+    },
+    {
+      "fullCalls": 64,
+      "id": 43,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 44,
+      "mutations": 32,
+      "unseen": 32
+    },
+    {
+      "fullCalls": 64,
+      "id": 45,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 46,
+      "mutations": 11,
+      "unseen": 11
+    },
+    {
+      "fullCalls": 64,
+      "id": 47,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 48,
+      "mutations": 40,
+      "unseen": 40
+    },
+    {
+      "fullCalls": 64,
+      "id": 49,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 50,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 51,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 52,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 53,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 54,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 55,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 56,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 57,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 58,
+      "mutations": 40,
+      "unseen": 40
+    },
+    {
+      "fullCalls": 64,
+      "id": 59,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 60,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 61,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 62,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 63,
+      "mutations": 41,
+      "unseen": 41
+    },
+    {
+      "fullCalls": 64,
+      "id": 64,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 65,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 66,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 67,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 68,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 69,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 70,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 71,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 72,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 73,
+      "mutations": 41,
+      "unseen": 41
+    },
+    {
+      "fullCalls": 64,
+      "id": 74,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 75,
+      "mutations": 41,
+      "unseen": 41
+    },
+    {
+      "fullCalls": 64,
+      "id": 76,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 77,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 78,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 79,
+      "mutations": 44,
+      "unseen": 44
+    },
+    {
+      "fullCalls": 64,
+      "id": 80,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 81,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 82,
+      "mutations": 49,
+      "unseen": 49
+    },
+    {
+      "fullCalls": 64,
+      "id": 83,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 84,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 85,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 86,
+      "mutations": 48,
+      "unseen": 48
+    },
+    {
+      "fullCalls": 64,
+      "id": 87,
+      "mutations": 42,
+      "unseen": 42
+    },
+    {
+      "fullCalls": 64,
+      "id": 88,
+      "mutations": 43,
+      "unseen": 43
+    },
+    {
+      "fullCalls": 64,
+      "id": 89,
+      "mutations": 45,
+      "unseen": 45
+    },
+    {
+      "fullCalls": 64,
+      "id": 90,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 91,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 92,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 93,
+      "mutations": 47,
+      "unseen": 47
+    },
+    {
+      "fullCalls": 64,
+      "id": 94,
+      "mutations": 46,
+      "unseen": 46
+    },
+    {
+      "fullCalls": 64,
+      "id": 95,
+      "mutations": 36,
+      "unseen": 36
+    }
+  ],
+  "signed": {
+    "inferred": 4104,
+    "partial": 6651
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "code": {
+    "arity36.py": "9249c4116cb595736bace9b645cc07a6143148bbda384ff3b5fa708b73933b56",
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "host36.py": "e06298f61492e3fcb95a43479f16f709aeb4847d6ff5911f42621ab2aec5bf19",
+    "real36.mjs": "be756b5d2dee393f5b1afbc57a00e1d9ecb11400aa44add79d656fd3f4853f44"
+  },
+  "evaluation": "every vector length 9 and 10 plus 384 fresh long and sparse cases; all purchased inputs excluded for all comparisons. No real documents.",
+  "families": "positions 0..10 symmetric in the synthetic fixtures, remainder include duplicate identities and position-dependent contact",
+  "method": "n=3 exact behavior; active queries among n<=8; published horizon n<=20. Challenge via boundary sweeps among n=16..20. Same cost non-directed random control. Audit only vetoes, no refitting.",
+  "tasks": [
+    [
+      "export",
+      0
+    ],
+    [
+      "notes",
+      0
+    ],
+    [
+      "publish",
+      0
+    ],
+    [
+      "stage",
+      0
+    ],
+    [
+      "rhythm",
+      0
+    ],
+    [
+      "wreck",
+      -1
+    ],
+    [
+      "boss",
+      2
+    ],
+    [
+      "boss",
+      3
+    ],
+    [
+      "boss",
+      4
+    ],
+    [
+      "boss",
+      5
+    ],
+    [
+      "combo",
+      100
+    ],
+    [
+      "combo",
+      2
+    ],
+    [
+      "combo",
+      4
+    ],
+    [
+      "combo",
+      8
+    ],
+    [
+      "wreck",
+      3
+    ],
+    [
+      "wreck",
+      11
+    ]
+  ]
+}

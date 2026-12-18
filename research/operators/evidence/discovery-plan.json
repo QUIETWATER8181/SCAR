@@ -1,0 +1,20 @@
+{
+  "budget": "up to 600 distinct history receipts per environment in discovery; active horizon always 16. compare to short budget 180 separately.",
+  "code": {
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "discover35.py": "da25fc42fc45f640417350888504ce860b77ed451e4473b481613ab951a95962",
+    "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41"
+  },
+  "count": 48,
+  "groups": [
+    "arbitrary",
+    "two",
+    "three",
+    "four",
+    "five",
+    "rare"
+  ],
+  "prior": "all 100 stage-34 new cases; repeat detection on 48 anonymous tables in two domains.",
+  "score": "held target histories excluded from paid queries, hidden structure exact recovery checked by referee only. Query every action unless one nonstandard event is found. Unknown or falsified relations are not published.",
+  "seed": 351218
+}

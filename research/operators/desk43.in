@@ -1,0 +1,47 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>SCAR · 认知运算实验台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;--ink:#153139;--sea:#08695c;--rust:#a34826;--line:#d8e0d7;--light:#516668;background:#f6f5ef;color:var(--ink);font:15px/1.7 "Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1220px;margin:auto;padding:23px 35px 46px}header,nav,.metrics,.row,.split{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header,.split{justify-content:space-between}
+header{border-bottom:1px solid #cdd5ce;padding-bottom:16px;letter-spacing:1px}header b{letter-spacing:2px}header i{display:inline-block;width:14px;height:14px;border-radius:50%;border:4px solid var(--sea);box-shadow:7px 0 0 -3px #dd803d;margin-right:11px}
+small,.minor,footer{font-size:13px;color:var(--light)}h1,h2,h3,p{margin:0}h1{font-size:clamp(27px,3.3vw,43px);line-height:1.35;letter-spacing:-.8px;margin:25px 0 7px}h2{font-size:22px;line-height:1.45;margin:6px 0 11px}h3{font-size:16px;line-height:1.65}p{margin:9px 0}nav{gap:6px;margin:20px 0 18px}
+button,select,input{font:inherit;color:inherit;cursor:pointer;max-width:100%}button,select{padding:8px 13px;font-weight:600;font-size:14px;border:1px solid #c7d1ca;border-radius:8px;background:#fffefa}button:disabled{cursor:default;opacity:.55}.on,.primary{color:white;background:var(--sea);border-color:var(--sea)}button:enabled:hover{background:#dbefe6;color:var(--sea)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #db843f;outline-offset:2px}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;align-items:start}.panel{border:1px solid var(--line);border-radius:15px;padding:22px 24px;background:#fffefa;min-width:0}.dark{background:#103e40;border-color:#103e40;color:white}.tag{font-size:12px;font-weight:700;color:var(--sea);letter-spacing:1.2px}.dark small,.dark .tag{color:#a9dfcf}.dark button,.dark select{color:#143c3a}.dark .on,.dark .primary{background:#b9ecd4}.dark button.on:hover{background:#a3dccc}
+.metrics{margin:14px 0 18px;align-items:start}.metric{flex:1;min-width:85px}.metric small{display:block}.metric strong{font:600 31px/1.3 Georgia,serif}.note{border-left:3px solid #b65a32;padding:12px 15px;background:#f9eee2;margin-top:15px;font-size:14px}.mt{margin-top:16px}.mini,label{font-size:14px}label select{margin:4px 0}input[type=range]{accent-color:var(--sea);width:100%}input[type=checkbox]{accent-color:var(--sea)}
+.wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;text-align:right;font-variant-numeric:tabular-nums;margin:10px 0}td,th{padding:8px 3px;border-bottom:1px solid var(--line)}th{font-size:13px;color:#506367}td:first-child,th:first-child{text-align:left}.good{color:#00624e;background:#e2f2e9;font-weight:700}.split{font-size:14px}.ok{color:var(--sea)}.warn{color:var(--rust)}svg{width:100%;display:block;margin:10px 0}
+.switch{border:1px solid #537574;border-radius:10px;padding:11px 14px;margin:9px 0;display:flex;align-items:center;gap:10px;justify-content:space-between;font-size:15px}.switch b{color:#aee5d1}.switch button{min-width:76px}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}.choice{background:#184e4e;padding:14px;border-radius:10px}.choice strong{display:block;font-size:22px;color:#ffbf8f;line-height:1.75}.choice:last-child strong{color:#b9edd6}.soft{background:#e1f2e9;padding:12px;border-radius:8px}.strip{padding:12px;background:#f0f3ed;border-radius:10px;margin:10px 0}.steps{display:flex;flex-wrap:wrap;gap:3px;font-size:13px}.steps span{padding:4px 7px;background:#e1f2e9;border-radius:4px}.steps .alert{background:#ffdbc2;color:var(--rust)}
+.matrix{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:11px 0}.matrix div{border-radius:5px;background:#f1eee8;text-align:center;padding:4px}.matrix .real{background:#136c60;color:white}.matrix .conditional{background:#c8ebdc;color:#05473d}.matrix .picked{box-shadow:inset 0 0 0 2px #c27337}.track{display:grid;grid-template-columns:repeat(96,minmax(1px,1fr));gap:1px;margin:10px 0}.track button{padding:0;height:32px;border:0;border-radius:2px;background:#d7ded7}.track button.kept{background:#288979}.track button.used{background:#064a41}.track button.current{background:#e47f3e}.chip{display:inline-block;font-size:13px;font-weight:600;color:#106252;border-radius:6px;background:#e1f2e9;padding:4px 8px;margin:2px}.rail{height:10px;background:#e4e9e4;border-radius:6px;overflow:hidden;margin:6px 0 14px}.rail span{display:block;background:var(--sea);height:100%}.rail .second{background:#b15835}
+footer{border-top:1px solid var(--line);margin-top:22px;padding-top:15px}
+@media(max-width:880px){main{padding:16px 14px}.panel{padding:16px}.grid{grid-template-columns:1fr;gap:12px}h2{font-size:20px}nav button{flex:auto}button,select{padding:7px 9px}.metric{min-width:82px}.metric strong{font-size:23px}.row,.metrics{gap:6px}td,th{font-size:12px}header{gap:3px}.switch{padding:9px;font-size:13px}.choices{gap:7px}.choice{padding:11px}.choice strong{font-size:18px}.track{grid-template-columns:repeat(48,minmax(1px,1fr))}.track button{height:20px}}
+</style></head><body><main>
+<header><b><i></i> SCAR　/　35—43</b><small>认知运算研究　·　离线实验台　·　2026.12.18</small></header>
+<h1>从一个反例，到一条可以复用的运算</h1><div class="minor">亲自改变输入，观察运算怎样诞生、被重新组合、退出，以及在证据不足时停止使用。</div>
+<nav aria-label="实验主题"></nav>
+<section><div class="grid"><div class="panel dark"><div class="tag">01　从撤销记录中识别运算</div>
+<h2>哪些动作会改变快照记录？</h2><p class="mini">切换三个条件。旧程序把二元异或连续用两次，新程序只靠观测产生的四个判断节点计算结果。</p>
+<select id="case" aria-label="旧错例"></select><div id="conditions"></div><div id="result" aria-live="polite"></div><small>按钮改变的是抽象条件。这里的“反转”指改变该步是否记录快照，不代表执行撤销。</small></div>
+<div class="panel"><div class="tag">学到的完整映射</div><h2>至少两项成立，就反转</h2><div id="table"></div><div id="proof"></div></div></div></section>
+<section hidden><div class="panel"><div class="tag">02　96 个新任务中的真实调用记录</div><h2>运算 23 的生命周期</h2><p>三项多数判断在端口重排和输出反转后归入编号 23。浅绿为可用，深绿为实际链接，橙色为当前轮。每轮由两个本地函数的返回值按实验规则组合。</p>
+<div id="track" class="track"></div><div class="split"><b id="stepName"></b><small>点击色条或拖动滑块</small></div><input id="epoch" type="range" min="1" max="96" value="7">
+<div class="row"><button onclick="go(4)">首次入库 · 4</button><button onclick="go(7)">实际调用 · 7</button><button onclick="go(30)">退出 · 30</button><button onclick="go(74)">重新进入 · 74</button><button onclick="go(76)">再次调用 · 76</button></div></div>
+<div class="grid mt"><div class="panel" id="record"></div><div class="panel"><h3>本轮 64 种输入的结果</h3><div class="matrix" id="answers"></div><small>深绿为直接回执，浅绿为在组合结构承诺下推断的结果。按输入编号 0 至 63 排列。所有结论都经完整调用另行核对。</small></div></div></section>
+<section hidden><div class="grid"><div class="panel"><div class="tag">03　运算会随时间改变吗</div><h2>第 16 步以前，看起来都对</h2>
+<select id="clockcase" aria-label="时变规则案例"></select><div id="clockInfo"></div><label class="split">查看第几步 <b id="timeLabel"></b></label><input id="timepoint" type="range" min="16" max="30" value="17"><div id="clockOut"></div></div>
+<div class="panel"><h3>用更长的历史做独立检查</h3><div id="temporal"></div><p class="note">观测到规律重复，与宿主保证规律会重复，是两件事。若规则只在第 22 步后改变，前六个时点再完整也不能排除这个例外。</p></div></div></section>
+<section hidden><div class="panel"><div class="tag">04　发现费用与日常使用费用分开</div><h2>旧库应该保留吗？</h2><select id="bound" aria-label="规则组"><option value="prior-majority">旧多数表决组</option><option value="fresh-learnable">新多数表决组</option><option value="fresh-old">新异或组</option><option value="fresh-unseen">新条件 · 恰好一项</option><option value="fresh-needle">特定历史例外</option><option value="fresh">新题总计</option></select><div id="reuse"></div></div>
+<div class="grid mt"><div class="panel" id="library"></div><div class="panel" id="retention"></div></div></section>
+<section hidden><div class="grid"><div class="panel"><div class="tag">05　真实函数 · 每配置 4,096 种输入</div><h2>把使用前提拿掉，会怎样？</h2>
+<select id="perm" aria-label="方向实验"><option value="old">原 8 个队列优先级配置</option><option value="new">新 32 个有一致方向的配置</option><option value="negative">8 个方向会反转的配置</option></select>
+<div id="boundary"></div></div><div class="panel"><h3>两个无法靠多问旧问题解决的例子</h3><p>同一对词反复出现，可能只能记一次。排在队列前面的任务一旦激活，也可能让后面的任务失去优先权。仅统计“有几个输入为真”会漏掉这两种关系。</p><div id="stress"></div></div></div></section>
+<section hidden><div class="grid"><div class="panel"><div class="tag">06　决定什么时候值得学习</div><h2>预测 64 个结果，选择哪条路线？</h2>
+<label class="split">每次额外等待 <b id="priceTag"></b></label><input type="range" id="price" min="0" max="200" value="0">
+<div class="row"><label><input type="checkbox" id="bulk"> 可批量调用</label><label><input type="checkbox" id="license" checked> 宿主确认结构</label><label><input type="checkbox" id="mandatory"> 强制逐项核验</label></div>
+<div id="route"></div></div><div class="panel"><h3>语言模型会遵守这些条件吗？</h3><div id="llm"></div></div></div></section>
+<footer>本地运行，内容来自合成任务与原版函数回执。页面回放和公式计算都不改变项目，不调用网络或模型。条件性证明不提供写入授权。</footer>
+</main>
+<script>
+'use strict'
+const D=/*DATA*/
+/*APP*/
+</script></body></html>

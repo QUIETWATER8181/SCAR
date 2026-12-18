@@ -1,6 +1,6 @@
 # SCAR · State Convergence and Residue
 
-[中文说明](README.zh-CN.md) · [Specification](spec/SCR-2.md) · [Examples](examples/) · [Measurements](BENCHMARK.md) · [Apache-2.0](LICENSE)
+[中文说明](README.zh-CN.md) · [Specification](spec/SCR-2.md) · [Examples](examples/) · [Measurements](BENCHMARK.md) · [Apache-2.0](LICENSE) · [Operator learning experiments](research/)
 
 An agent editing a project needs to know **what to read, when a proposal has gone stale, and what the edit would break**. SCAR provides a local reference implementation for those decisions.
 

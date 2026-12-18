@@ -1,0 +1,11 @@
+{
+  "code": {
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "frontier37.py": "31bd47f793215816c44bf9e72661ea24c0a3606bb27015eb9a31b56733b6cf9c",
+    "orientation38.py": "5c2e3037d13623d2e36d284bec13899ddfd11af076cc53a9fa1865c5d779acfb",
+    "real38.mjs": "df22ac7631dd3edba623071b9d8f3d5d7aaaf3ffc0919a037dfeeb3d4005be47",
+    "signed38.py": "bd63969e199cc0909739543517adc7d01961d32754eab8544d34cd25c182ab86"
+  },
+  "grouping": "P37 audit matched assets plus 5x8 new fixtures, N=12, adaptive, random and capped. Cost per call.",
+  "premise": "unateness supplied by host for the first five families. Last family deliberately violates it. Finite exhaustive labels used for evaluation only."
+}

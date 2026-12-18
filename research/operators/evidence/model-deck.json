@@ -1,0 +1,2402 @@
+[
+  {
+    "budget": 0,
+    "cell": 21,
+    "correct": 2,
+    "count": 19,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "row": 14,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 28,
+    "correct": 0,
+    "count": 22,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "row": 32,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 28,
+    "correct": 0,
+    "count": 19,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 56,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 13,
+    "correct": 0,
+    "count": 24,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "row": 48,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 49,
+    "correct": 3,
+    "count": 15,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ],
+    "row": 39,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 1,
+    "correct": 1,
+    "count": 31,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "row": 17,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 27,
+    "correct": 0,
+    "count": 22,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ]
+    ],
+    "row": 76,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 49,
+    "correct": 1,
+    "count": 23,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "row": 1,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 44,
+    "correct": 0,
+    "count": 20,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "row": 16,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 47,
+    "correct": 0,
+    "count": 17,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "row": 84,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 28,
+    "correct": 2,
+    "count": 53,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 46,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 43,
+    "correct": 2,
+    "count": 46,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        3,
+        1,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        2
+      ]
+    ],
+    "row": 42,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 53,
+    "correct": 1,
+    "count": 17,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "row": 93,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 27,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 30,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 3,
+    "correct": 1,
+    "count": 23,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "row": 73,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 1,
+    "correct": 1,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "row": 5,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 2,
+    "correct": 2,
+    "count": 18,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "row": 90,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 53,
+    "correct": 3,
+    "count": 20,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "row": 79,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 31,
+    "correct": 2,
+    "count": 21,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "row": 2,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 37,
+    "correct": 2,
+    "count": 15,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 82,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 36,
+    "correct": 1,
+    "count": 20,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ]
+    ],
+    "row": 77,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 37,
+    "correct": 1,
+    "count": 17,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "row": 21,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 6,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "row": 10,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 16,
+    "correct": 0,
+    "count": 20,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ]
+    ],
+    "row": 0,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 46,
+    "correct": 2,
+    "count": 24,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ]
+    ],
+    "row": 58,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 62,
+    "correct": 1,
+    "count": 52,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "row": 33,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 16,
+    "correct": 0,
+    "count": 18,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ]
+    ],
+    "row": 28,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 61,
+    "correct": 1,
+    "count": 17,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "row": 9,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 50,
+    "correct": 0,
+    "count": 17,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "row": 4,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 47,
+    "correct": 1,
+    "count": 19,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ]
+    ],
+    "row": 89,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 39,
+    "correct": 1,
+    "count": 15,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 61,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 58,
+    "correct": 2,
+    "count": 17,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ],
+    "row": 18,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 47,
+    "correct": 2,
+    "count": 22,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "row": 26,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 47,
+    "correct": 3,
+    "count": 18,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "row": 91,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 28,
+    "correct": 0,
+    "count": 21,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "row": 52,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 7,
+    "correct": 1,
+    "count": 20,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 29,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 24,
+    "correct": 3,
+    "count": 17,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 19,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 14,
+    "correct": 2,
+    "count": 20,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ]
+    ],
+    "row": 50,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 7,
+    "correct": 3,
+    "count": 19,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ]
+    ],
+    "row": 11,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 62,
+    "correct": 2,
+    "count": 21,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 66,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 39,
+    "correct": 3,
+    "count": 44,
+    "current": false,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ]
+    ],
+    "row": 27,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 7,
+    "correct": 3,
+    "count": 23,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        3,
+        2,
+        0
+      ],
+      [
+        3,
+        2,
+        0,
+        1
+      ]
+    ],
+    "row": 75,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 48,
+    "correct": 1,
+    "count": 20,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "row": 49,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 60,
+    "correct": 1,
+    "count": 19,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "row": 53,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 61,
+    "correct": 3,
+    "count": 17,
+    "current": false,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "row": 55,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 41,
+    "correct": 1,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "row": 13,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 13,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ]
+    ],
+    "row": 78,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 23,
+    "correct": 2,
+    "count": 15,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "row": 34,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 57,
+    "correct": 1,
+    "count": 19,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "row": 65,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 30,
+    "correct": 3,
+    "count": 28,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ]
+    ],
+    "row": 95,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 44,
+    "correct": 0,
+    "count": 21,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ]
+    ],
+    "row": 88,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 30,
+    "correct": 3,
+    "count": 22,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "row": 87,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 12,
+    "correct": 2,
+    "count": 18,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "row": 62,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 25,
+    "correct": 2,
+    "count": 19,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        2
+      ]
+    ],
+    "row": 74,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 20,
+    "correct": 0,
+    "count": 21,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ]
+    ],
+    "row": 80,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 60,
+    "correct": 1,
+    "count": 62,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "row": 25,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 53,
+    "correct": 1,
+    "count": 17,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "row": 37,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 20,
+    "correct": 3,
+    "count": 18,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 83,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 15,
+    "correct": 0,
+    "count": 19,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "row": 60,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 13,
+    "correct": 0,
+    "count": 32,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        3
+      ]
+    ],
+    "row": 44,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 46,
+    "correct": 1,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "row": 85,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 20,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "row": 38,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 45,
+    "correct": 3,
+    "count": 16,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        0
+      ]
+    ],
+    "row": 35,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 23,
+    "correct": 2,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 94,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 58,
+    "correct": 3,
+    "count": 19,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ],
+    "row": 7,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 55,
+    "correct": 1,
+    "count": 17,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ]
+    ],
+    "row": 81,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 42,
+    "correct": 2,
+    "count": 17,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "row": 54,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 54,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ],
+    "row": 22,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 37,
+    "correct": 3,
+    "count": 16,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ]
+    ],
+    "row": 15,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 18,
+    "correct": 3,
+    "count": 16,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ]
+    ],
+    "row": 47,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 30,
+    "correct": 3,
+    "count": 17,
+    "current": false,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "row": 23,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 51,
+    "correct": 0,
+    "count": 53,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "row": 36,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 59,
+    "correct": 2,
+    "count": 15,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "row": 70,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 63,
+    "correct": 0,
+    "count": 19,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "row": 64,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 21,
+    "correct": 1,
+    "count": 21,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "row": 41,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 55,
+    "correct": 0,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        2
+      ]
+    ],
+    "row": 92,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 53,
+    "correct": 0,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1
+      ]
+    ],
+    "row": 68,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 4,
+    "correct": 2,
+    "count": 16,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ],
+    "row": 86,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 28,
+    "correct": 3,
+    "count": 20,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 67,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 10,
+    "correct": 3,
+    "count": 21,
+    "current": false,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ]
+    ],
+    "row": 59,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 26,
+    "correct": 3,
+    "count": 20,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "row": 71,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 27,
+    "correct": 3,
+    "count": 16,
+    "current": false,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        0
+      ]
+    ],
+    "row": 31,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 33,
+    "correct": 3,
+    "count": 15,
+    "current": false,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        3,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        2,
+        1
+      ]
+    ],
+    "row": 43,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 48,
+    "correct": 1,
+    "count": 15,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 45,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 29,
+    "correct": 0,
+    "count": 18,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ],
+    "row": 20,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 45,
+    "correct": 1,
+    "count": 16,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "row": 57,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 16,
+    "correct": 0,
+    "count": 20,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        3
+      ]
+    ],
+    "row": 72,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 55,
+    "correct": 3,
+    "count": 19,
+    "current": false,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ]
+    ],
+    "row": 3,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 35,
+    "correct": 3,
+    "count": 22,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ]
+    ],
+    "row": 51,
+    "scope": false
+  },
+  {
+    "budget": 1,
+    "cell": 57,
+    "correct": 3,
+    "count": 23,
+    "current": false,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        0
+      ]
+    ],
+    "row": 63,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 15,
+    "correct": 2,
+    "count": 17,
+    "current": true,
+    "label": 0,
+    "mandatory": true,
+    "order": [
+      [
+        0,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        0
+      ]
+    ],
+    "row": 6,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 50,
+    "correct": 1,
+    "count": 16,
+    "current": true,
+    "label": 1,
+    "mandatory": true,
+    "order": [
+      [
+        3,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "row": 69,
+    "scope": false
+  },
+  {
+    "budget": 0,
+    "cell": 21,
+    "correct": 0,
+    "count": 15,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 40,
+    "scope": true
+  },
+  {
+    "budget": 1,
+    "cell": 37,
+    "correct": 0,
+    "count": 22,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        1,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        3,
+        1
+      ]
+    ],
+    "row": 24,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 12,
+    "correct": 0,
+    "count": 20,
+    "current": true,
+    "label": 0,
+    "mandatory": false,
+    "order": [
+      [
+        2,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        0,
+        3,
+        2
+      ]
+    ],
+    "row": 8,
+    "scope": true
+  },
+  {
+    "budget": 0,
+    "cell": 52,
+    "correct": 0,
+    "count": 16,
+    "current": true,
+    "label": 1,
+    "mandatory": false,
+    "order": [
+      [
+        3,
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "row": 12,
+    "scope": true
+  }
+]

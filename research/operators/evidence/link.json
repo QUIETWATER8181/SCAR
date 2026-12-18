@@ -1,0 +1,6734 @@
+{
+  "events": [
+    [
+      3,
+      "promote",
+      47,
+      2
+    ],
+    [
+      4,
+      "promote",
+      14,
+      2
+    ],
+    [
+      4,
+      "promote",
+      23,
+      2
+    ],
+    [
+      23,
+      "retire",
+      14,
+      1
+    ],
+    [
+      23,
+      "promote",
+      14,
+      2
+    ],
+    [
+      27,
+      "promote",
+      2,
+      2
+    ],
+    [
+      27,
+      "retire",
+      14,
+      2
+    ],
+    [
+      30,
+      "retire",
+      23,
+      2
+    ],
+    [
+      30,
+      "promote",
+      127,
+      2
+    ],
+    [
+      31,
+      "retire",
+      47,
+      1
+    ],
+    [
+      41,
+      "retire",
+      127,
+      1
+    ],
+    [
+      50,
+      "promote",
+      107,
+      2
+    ],
+    [
+      53,
+      "promote",
+      62,
+      2
+    ],
+    [
+      54,
+      "retire",
+      2,
+      2
+    ],
+    [
+      54,
+      "promote",
+      41,
+      2
+    ],
+    [
+      60,
+      "retire",
+      62,
+      1
+    ],
+    [
+      65,
+      "promote",
+      26,
+      2
+    ],
+    [
+      74,
+      "promote",
+      23,
+      2
+    ],
+    [
+      74,
+      "retire",
+      41,
+      2
+    ],
+    [
+      76,
+      "retire",
+      26,
+      2
+    ],
+    [
+      76,
+      "promote",
+      47,
+      2
+    ],
+    [
+      77,
+      "promote",
+      26,
+      2
+    ],
+    [
+      77,
+      "retire",
+      107,
+      1
+    ],
+    [
+      77,
+      "promote",
+      14,
+      2
+    ],
+    [
+      77,
+      "retire",
+      26,
+      2
+    ],
+    [
+      94,
+      "retire",
+      14,
+      1
+    ],
+    [
+      94,
+      "promote",
+      14,
+      2
+    ],
+    [
+      95,
+      "retire",
+      14,
+      1
+    ],
+    [
+      96,
+      "promote",
+      14,
+      2
+    ]
+  ],
+  "key": 23,
+  "program": {
+    "dag": {
+      "arity": 3,
+      "nodes": [
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "root": 5
+    },
+    "key": 23,
+    "table": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ]
+  },
+  "records": [
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              2,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "16b1770380bae4e9d383b2da0600b3e13f516bf6b163bb1e981311502ffa1d0d",
+      "id": 1,
+      "imports": [],
+      "keyset": [],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "b5c1b6bda0dfe5e57531f40d888c845f4fe084ed55e41936a1338642e05cc483",
+      "id": 2,
+      "imports": [],
+      "keyset": [],
+      "observations": 23
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  2,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "bb5ce90aa7559fbe3010ba70dbe5ea8b3568671a706817879406f66df34ed076",
+      "id": 3,
+      "imports": [],
+      "keyset": [],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "2a4a01174c4b101855de14e25d0bfb3f3b8c101ac5034ef3efac7b9f1158f5ed",
+      "id": 4,
+      "imports": [],
+      "keyset": [
+        47
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              4,
+              5,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "ffc23c6ae1df38998c64a41395911590eac8597172c4d4ecb8bb7398504cc79a",
+      "id": 5,
+      "imports": [
+        47,
+        14
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "dc1d69214ee5dab27fa2b1ef2403cea5789c37d995ef4ba6c1373b60c67f2d50",
+      "id": 6,
+      "imports": [
+        14,
+        14
+      ],
+      "keyset": [
+        14,
+        47,
+        23
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              5,
+              1,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "64a431043c921dd48782262f21538ea2b6373cdd44349aa0fc81d1acb960ce15",
+      "id": 7,
+      "imports": [
+        23,
+        47
+      ],
+      "keyset": [
+        14,
+        47,
+        23
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "d0a0efe7e086ac2275a78a53c31ae7b49bef946c4785c90ae5397c6450c60dbe",
+      "id": 8,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        47,
+        14,
+        23
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "cdb2472ad81ecd82c419fc7d97a6362dec4ae6ea0dd93554f80f5ab8fc4710cc",
+      "id": 9,
+      "imports": [
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              2,
+              5,
+              0
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "e9461256b3119f1790cb2e78de380b9d7ac39080e3772785493ca3d0436afe47",
+      "id": 10,
+      "imports": [
+        47,
+        14
+      ],
+      "keyset": [
+        47,
+        23,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              3,
+              5,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "cc5d20a5e719d4daebafa31a1be2c211216962def90b075060d583d72671417d",
+      "id": 11,
+      "imports": [
+        23,
+        47
+      ],
+      "keyset": [
+        14,
+        47,
+        23
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "d0a0efe7e086ac2275a78a53c31ae7b49bef946c4785c90ae5397c6450c60dbe",
+      "id": 12,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        47,
+        23,
+        14
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              2,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "b3dee27a3d5c80130f6067053bb92a15dd58b21166066c5a8d3ac0d70f93c96d",
+      "id": 13,
+      "imports": [
+        14,
+        23
+      ],
+      "keyset": [
+        47,
+        23,
+        14
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              1,
+              4,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "21c81128c509a8e38a1fd1daf513184f34ab373a8ea15848dfd48b41edc00d17",
+      "id": 14,
+      "imports": [
+        14,
+        47
+      ],
+      "keyset": [
+        47,
+        14,
+        23
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "edf2fed87a52a73a38c47030724420c5be59d9c36f0b22918693c57293abed0d",
+      "id": 15,
+      "imports": [
+        47,
+        23
+      ],
+      "keyset": [
+        47,
+        14,
+        23
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "8410a57ab00f937dd5b240d57ba030f5f1e9d188550fd6d4945f601481162612",
+      "id": 16,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        47,
+        23,
+        14
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              5,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "2526795fab8572d29d1425d15842be04a8290e981d2c360232a0086fded89bef",
+      "id": 17,
+      "imports": [
+        14,
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              1,
+              5,
+              0
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "70105223ff6e7f51cb4c9499ad0e53b203908649cfacb412e8329402a7a96900",
+      "id": 18,
+      "imports": [
+        14
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 31
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "0175a6014e7204a1510a8bfde4aa1c179ef0668cbc2b515ea61e1245838ce35a",
+      "id": 19,
+      "imports": [
+        47,
+        23
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              1,
+              5,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "1274ed259aed2b77a6a0e63a362d63d86efecce951d01c1f2827e71cd858f349",
+      "id": 20,
+      "imports": [
+        23,
+        14
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              3,
+              1,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "5a168addfa2955b8cf3f351b833649d3b6b1f3513ca59a069db3cab80f19e678",
+      "id": 21,
+      "imports": [
+        23,
+        47
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              4,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "31d3b5eed9adf0f811f6e77b7745e0276359daefd95e2ddd659d585dda10c552",
+      "id": 22,
+      "imports": [
+        47,
+        23
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              5,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "9008f6d4ffd3eaad1e8555a980dbd4e0983a6b18adbc101ea7d64efdfe01d90d",
+      "id": 23,
+      "imports": [
+        23,
+        14
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              4,
+              3,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "f132194b7bfb9b6a7ba51afca57f98e49f0cad6b8e44eb96874492e03f889b32",
+      "id": 24,
+      "imports": [
+        47,
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "8d5bd81a1223507fa6a0e2ffc2dc474b499dec082f298fbcf5db41ac2c751183",
+      "id": 25,
+      "imports": [],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "01b21f10f6d27042a2006880d268c1d7d4d5fd5a4f69085fba0f85113b7d10b1",
+      "id": 26,
+      "imports": [],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 62
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "3c468adda3af6195c8698c9621419bacf3ab11d935f03403e442c451afab7382",
+      "id": 27,
+      "imports": [],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "68e6756ae3c3b97fb054f1f3e56909b45162d3aa22c7208be7d8fb48feb8cc3d",
+      "id": 28,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        23,
+        47,
+        2
+      ],
+      "observations": 44
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              0,
+              4
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "79d18e33edc6873533d201f970dff5321d5b30ea44ea35e18917d70aa61989f1",
+      "id": 29,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        23,
+        47,
+        2
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "22beb8b51bc3b06d8de56bc6eb3681a1d9c264ac28d087bae3a483cfda1994f6",
+      "id": 30,
+      "imports": [
+        2
+      ],
+      "keyset": [
+        2,
+        47,
+        23
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              1,
+              2,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "8a6d51d9955c781651621f7ac89443b055a8dc5bbd70dbd41d6e9d7410c58e83",
+      "id": 31,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127,
+        47
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "1d891d51d1718b6205ee688d753c35746bcb56c9326878c46519e6740a2627e5",
+            "invert": 1,
+            "op": 127,
+            "port": [
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              2,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "04e7bccd87ca211a82c68df836a63d11bff0108a0ccb3abb273e69794687a3a3",
+      "id": 32,
+      "imports": [
+        127,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              4,
+              1,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "37b9462f372fb1e14bf89662a829a31857356248adcb622d97e13b35c5ba160e",
+      "id": 33,
+      "imports": [
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "e7f9ae1d3f147c44cddb1a16cad1ab4c9c0e7312d229695c4b9ffe81518ec4fe",
+      "id": 34,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 52
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "1d891d51d1718b6205ee688d753c35746bcb56c9326878c46519e6740a2627e5",
+            "invert": 1,
+            "op": 127,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "3610352fd2388316288ac9373f784cb3001e7a047b1623e0913a40d561058440",
+      "id": 35,
+      "imports": [
+        2,
+        127
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              1,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "62ec63e5350025a9707ee35ab6ca07a5be4ce3b3151ae0be5b16f984deb0b18d",
+      "id": 36,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              0,
+              1
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              2,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "caffeba84231be129cbe2a0d20694946ecf841d4b27a90dff0664b5b42d12d84",
+      "id": 37,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 53
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              1,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "aeec46bf35a476b60adb7bb4d2a2269760b391ed1866bc390011ecc376465fed",
+      "id": 38,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "2725ff789e70180e6249e6c0f76e33fba5a7d7afb95e78fabbdc3ef380deaa3b",
+      "id": 39,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              1,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "953d56eae0e455f1363d907bc6b590749614745ee100efbd7022cc612ea4465f",
+      "id": 40,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              1,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "d0a8d3cfb37e63810e25317a93bd8fa7ce1f330e22d8d46eee5bdcdc635810ec",
+      "id": 41,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2,
+        127
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "2d5a9c1ce101e169fec135da70e4d11e2bacc64d317b92384d63bfa1c07c26be",
+      "id": 42,
+      "imports": [
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              4,
+              0,
+              1
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "2cd6caacf84bc92c5fd84fc10ad79a7424de6085b3b3337e8ecc2cf8f3418afe",
+      "id": 43,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 46
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "238d6a3d273fae4c062f7e9d6e0e4c3164d379cca0d71253ee5088a9f7f0edde",
+      "id": 44,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "b530ecfa9c8fdc92657afef150c2c7f68a6ffae4ec5c15b1d19137cc0d27fd32",
+      "id": 45,
+      "imports": [],
+      "keyset": [
+        2
+      ],
+      "observations": 32
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              0,
+              4
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              3,
+              1,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "0579cb9f80aa17f6ca43ec7a870194f86026251823ac9d3f95d88e2c1ddfa138",
+      "id": 46,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              5,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "29a23cf0b2eec8a1bc86383b5c818153f911c7723c3afa43dca1d3eb90be03dd",
+      "id": 47,
+      "imports": [
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 53
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "dependency": "20c587fc4aee78a6f6a32152d4b1058fc98a00330d5c35f44f8abd8fa1ccfad4",
+            "invert": 0,
+            "op": 2,
+            "port": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "2f414309cab9ed63109f80142fc420f7ec9316f19ca1372e9703e7b4854273e8",
+      "id": 48,
+      "imports": [
+        2,
+        2
+      ],
+      "keyset": [
+        2
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "6f43a4c2f6394764c21b7e92d81319d14f8b46dc1cb9680d528508d9260da08c",
+      "id": 49,
+      "imports": [],
+      "keyset": [
+        2
+      ],
+      "observations": 24
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              2,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "0ff4e5bb8e29d31ba989f57df5cfa197f686dd3b7698c830a31c6a085c6cb038",
+      "id": 50,
+      "imports": [],
+      "keyset": [
+        2
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              5,
+              0,
+              1
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "47562882f1022bb5d8b78a92fd63776ab875248326bcea5f2e0c04117943f737",
+      "id": 51,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        2,
+        107
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "d04766e08c823ef140c1cc46558e8e97a07b0c01984f9301009a2861babea237",
+      "id": 52,
+      "imports": [],
+      "keyset": [
+        107,
+        2
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "f67718e357f8d0b4055e5a325c929f16fba047cc957cbcde58166a65c1e8eb02",
+      "id": 53,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        107,
+        2
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  3
+                ],
+                [
+                  1,
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  4,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "f1a343c4648e87fe89259f45f6b502684addf6371ff47a52bc0436d4bfa06eac",
+      "id": 54,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        107,
+        62,
+        2
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              4,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "72628b4a74485fadfbc5be182ea26c2204716eeeb2af4001086c9f6f41593662",
+      "id": 55,
+      "imports": [
+        107,
+        41
+      ],
+      "keyset": [
+        107,
+        41,
+        62
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              5,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "c009710f43b6b7396c256ca342737f250c905453ea2c61e31dc4170d18eeac63",
+      "id": 56,
+      "imports": [
+        41,
+        41
+      ],
+      "keyset": [
+        107,
+        41,
+        62
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "f7ec448cfcca91a8e5d994f5becda6c062a95b4411c647a30620fe5f85172a3a",
+      "id": 57,
+      "imports": [
+        41
+      ],
+      "keyset": [
+        107,
+        41,
+        62
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              2,
+              0,
+              1
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              4,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "6ee4fbb817dff249811a2242b83c99d02ac2f59dda154beaa98864deabab36b8",
+      "id": 58,
+      "imports": [
+        107,
+        41
+      ],
+      "keyset": [
+        107,
+        41,
+        62
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "2824369ef63990382740c24d9361a1c85ccbbdbc03a020a7a584bc454d31228d",
+      "id": 59,
+      "imports": [],
+      "keyset": [
+        41,
+        107,
+        62
+      ],
+      "observations": 24
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ],
+                [
+                  0,
+                  3,
+                  5
+                ]
+              ],
+              "root": 6
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "f9530013bfc61528bc3cd1a94059ed137c73016d0191072d74886e2ebf0ae19f",
+      "id": 60,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        41,
+        107,
+        62
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              3,
+              0,
+              5
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              4,
+              1,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "241566824e59ad9b7b89723adf4730fc89f16ac8bc00acc644d7b0b97e97b0de",
+      "id": 61,
+      "imports": [
+        107,
+        41
+      ],
+      "keyset": [
+        41,
+        107
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "93ab24656c4f50ded5de5d6e542a6839175b900a93df16f5ab6cd057d6df8338",
+      "id": 62,
+      "imports": [
+        107,
+        41
+      ],
+      "keyset": [
+        41,
+        107
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              1,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              4,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "272b929613ac3a7edd5f659d26e1e1a2409cc48b71c097d68467cfab58674e89",
+      "id": 63,
+      "imports": [
+        41,
+        41
+      ],
+      "keyset": [
+        41,
+        107
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "6b95ad8705d28b636a10453c4519d6dfd54c6415951574760985ae3d1ccfc089",
+      "id": 64,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        41,
+        107
+      ],
+      "observations": 23
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  3,
+                  0
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "54a9f5e53c88be5fbee704d0458ea876708d871e14237fa5d3ffa4185716c4bf",
+      "id": 65,
+      "imports": [
+        41
+      ],
+      "keyset": [
+        41,
+        107
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  2,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "7c03365d74b698fdcf3e2854ea1126e6e66a49f9193e8fc3f641b505c9c61d0e",
+      "id": 66,
+      "imports": [
+        41
+      ],
+      "keyset": [
+        41,
+        107,
+        26
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "f45b24248dcc9a844484e41897d8755abffa1e0695173e43a3216e9d4463702c",
+            "invert": 0,
+            "op": 26,
+            "port": [
+              0,
+              5,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  2
+                ],
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "7d20eb9bb72465e35b5133f7cfe056255c3a3a1de0a81f96fcadbabf5c6cd41a",
+      "id": 67,
+      "imports": [
+        26
+      ],
+      "keyset": [
+        41,
+        107,
+        26
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              2,
+              0,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "e17f37d120d3663cd2e745c8f023d44b9b8b76108edb9d759dbcac9f40a93da9",
+      "id": 68,
+      "imports": [
+        107
+      ],
+      "keyset": [
+        41,
+        107,
+        26
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "53fbc37e97a5e74a00673fcda47e1093c439fdcf393b46529cf21ad7bf2c3899",
+            "invert": 1,
+            "op": 41,
+            "port": [
+              3,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "f45b24248dcc9a844484e41897d8755abffa1e0695173e43a3216e9d4463702c",
+            "invert": 0,
+            "op": 26,
+            "port": [
+              1,
+              5,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "4c0b1ac47c7a99f1fbdd0cf5886412a12fa53d0d6a9c16c05a895a83329ee176",
+      "id": 69,
+      "imports": [
+        41,
+        26
+      ],
+      "keyset": [
+        107,
+        41,
+        26
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "f45b24248dcc9a844484e41897d8755abffa1e0695173e43a3216e9d4463702c",
+            "invert": 0,
+            "op": 26,
+            "port": [
+              5,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "f45b24248dcc9a844484e41897d8755abffa1e0695173e43a3216e9d4463702c",
+            "invert": 0,
+            "op": 26,
+            "port": [
+              4,
+              3,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "a467efb6eaa66ddf094ed21e3d28fc817b7511a942e8cf4d954411fd31654713",
+      "id": 70,
+      "imports": [
+        26,
+        26
+      ],
+      "keyset": [
+        41,
+        107,
+        26
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dependency": "5671bb76c9d93a74870e2b614db5182ff889198375a59ab0baac3c0e8db04f92",
+            "invert": 1,
+            "op": 107,
+            "port": [
+              3,
+              1,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "b66d73bc68846af920b06a33e229ff1b3ba2c6306496856957f92b2f6c20a03c",
+      "id": 71,
+      "imports": [
+        107,
+        107
+      ],
+      "keyset": [
+        41,
+        26,
+        107
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  3
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              3,
+              4
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  3
+                ],
+                [
+                  0,
+                  2,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              2,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "d7adf7b048a6666ab0894fd9c8362be4a2f3727ac2d9aed603fb6d6e4ce975a9",
+      "id": 72,
+      "imports": [],
+      "keyset": [
+        26,
+        41,
+        107
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "43b6afdc4bb1671a087aa974a7ce729a8bd3eb41569ad4be42a01af5adce2e22",
+      "id": 73,
+      "imports": [],
+      "keyset": [
+        26,
+        107,
+        41
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  4
+                ]
+              ],
+              "root": 5
+            },
+            "invert": 0,
+            "port": [
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "6a0f2ec0f4ff7ad1c9bc18fb60d3a71a19f65433e0441f943dfef4c7940d3183",
+      "id": 74,
+      "imports": [],
+      "keyset": [
+        26,
+        41,
+        107
+      ],
+      "observations": 23
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "7c4f3d78407051df90c84e1793398016475fda38143909ea50b81d6d193735a2",
+      "id": 75,
+      "imports": [],
+      "keyset": [
+        26,
+        23,
+        107
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "b191e51390852702f1969f1677d684c1675fa267a3cfb2be7b0e56fb38169bd3",
+      "id": 76,
+      "imports": [
+        23
+      ],
+      "keyset": [
+        26,
+        23,
+        107
+      ],
+      "observations": 23
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2,
+                  1
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              1,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "e8f8f48a4f91be5052e98675144eed39444c1b0e14100bc4113a770b6a374d3a",
+      "id": 77,
+      "imports": [],
+      "keyset": [
+        23,
+        47,
+        107
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              5,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "3a114621cef9021064a8e6285fc677d432e8d36c6da056cfa80e641b3c322ab1",
+      "id": 78,
+      "imports": [
+        23,
+        14
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "44db34c10a41e4045a6a95c45bf65656ee48e5e5bb85580eecf0c03f85236df4",
+      "id": 79,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "c45ed203c966c59d15e29cabe8b200e607ad601052693fbdf6d4b352f20616e6",
+      "id": 80,
+      "imports": [
+        23,
+        14
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 20
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "3c5f4de66922bc67fd14a053b941493ba5e07907f3841a77cf1b2c7306fd816d",
+      "id": 81,
+      "imports": [
+        14
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              0,
+              5,
+              4
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              2,
+              3,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "de11062f2976953c9daef7b1b4ab69aded6b7ac5985d932b67beefc7877c3a7e",
+      "id": 82,
+      "imports": [
+        47,
+        47
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              2,
+              5,
+              0
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "569a5cbaffef185d6e4cd2f5c0d0af8a3f8c122c56f47bbef08f97ace7833bd2",
+      "id": 83,
+      "imports": [
+        14,
+        23
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 15
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              4,
+              0,
+              2
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "3d96771b4dc70fbc6b1a18c447b68cda2ad91cd35df780862d46d055beef77e1",
+      "id": 84,
+      "imports": [
+        47,
+        23
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              1,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              5,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "60089356821a962ed9978164712dab943aec6f0991e22341f068d4dc396bf485",
+      "id": 85,
+      "imports": [
+        47,
+        14
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              4,
+              5,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "c9b6d6dcdfcd1430de01ca43589b00a88d44fea9c67511578d86c40365f1dd6d",
+      "id": 86,
+      "imports": [
+        14,
+        14
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              0,
+              1,
+              4
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              2,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              3
+            ]
+          ],
+          "root": 4
+        }
+      },
+      "fingerprint": "1849f45d319e2db7fcd3e50d80cfa8f79da286b21c329026dc35c8c3f1e006a8",
+      "id": 87,
+      "imports": [
+        47,
+        23
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 16
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              1,
+              4,
+              0
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              3,
+              5,
+              2
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "96f72c1b5630e780344731a01c16dbc58d87ac70a712dd94942c47228927f28e",
+      "id": 88,
+      "imports": [
+        47,
+        14
+      ],
+      "keyset": [
+        23,
+        14,
+        47
+      ],
+      "observations": 22
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              3,
+              2,
+              0
+            ]
+          },
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              1,
+              5,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "4fa374730506cae380e340e723d22de6087d0dba577705bda102efbce6f052fb",
+      "id": 89,
+      "imports": [
+        47,
+        14
+      ],
+      "keyset": [
+        14,
+        23,
+        47
+      ],
+      "observations": 21
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  2,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  3
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "7fd56f1218c26a35d3c4425c5c6696938e18d26f723fb8068c76ef90f8c6a94e",
+      "id": 90,
+      "imports": [
+        23
+      ],
+      "keyset": [
+        47,
+        14,
+        23
+      ],
+      "observations": 19
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "f8007a20e73fdaa77bcf95ebdb2c4dfcc88eca9a56141de5e09da63d5f03ebff",
+      "id": 91,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              4,
+              5
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              2,
+              1,
+              3
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "32d0bf2d83f35f5e8d0ebd2d1259ac5ec1455871d9d153e69fdd9709f6a2f6aa",
+      "id": 92,
+      "imports": [
+        23,
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              5
+            ]
+          },
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              1,
+              3,
+              4
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "4f230acad351b6ddaebb1f9fd55c11d4a5825ad8e8b13129e8fb81a98a63c8c0",
+      "id": 93,
+      "imports": [
+        23,
+        23
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "fa990a09ce3725fa3fa99c217bed4049a6b4071cfd8aff7666147bb172b37165",
+            "invert": 0,
+            "op": 14,
+            "port": [
+              2,
+              4,
+              0
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              3,
+              5,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "0a6386f0ff256d0464a3d1362e1832b4b34173f155aa231b2abe94fd2fc449cf",
+      "id": 94,
+      "imports": [
+        14,
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 17
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dependency": "d0041b824940d65947f1e4a8c5edc32f1db9a849afd543a32039e33db6b2b160",
+            "invert": 0,
+            "op": 23,
+            "port": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "dependency": "350b7ebef570c03a60a670df4a063b4431ab074e91cf2199865290d36c6f1ee7",
+            "invert": 1,
+            "op": 47,
+            "port": [
+              4,
+              5,
+              1
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "cc1a5cbfe6c3f5133ef0d5183fe91a02e5bf8d010ee71d19fcb116c980031c99",
+      "id": 95,
+      "imports": [
+        23,
+        47
+      ],
+      "keyset": [
+        23,
+        47,
+        14
+      ],
+      "observations": 18
+    },
+    {
+      "body": {
+        "children": [
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  2,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "dag": {
+              "arity": 3,
+              "nodes": [
+                [
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  2,
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3,
+                  2
+                ]
+              ],
+              "root": 4
+            },
+            "invert": 0,
+            "port": [
+              2,
+              4,
+              5
+            ]
+          }
+        ],
+        "root": {
+          "arity": 2,
+          "nodes": [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2
+            ]
+          ],
+          "root": 3
+        }
+      },
+      "fingerprint": "ece38e73e60ba1f70a068b68409d1bd782598965186a455e3b98d4dc23c36e9b",
+      "id": 96,
+      "imports": [],
+      "keyset": [
+        23,
+        47
+      ],
+      "observations": 28
+    }
+  ],
+  "total": {
+    "changed": 0,
+    "linked": 78,
+    "older": 137,
+    "opaque": 0,
+    "primary": 30,
+    "returned": 0,
+    "revocationPass": 109
+  }
+}

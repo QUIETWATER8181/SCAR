@@ -1,0 +1,15 @@
+{
+  "budget": 64,
+  "code": {
+    "accept40.py": "ae0b3081490ad2ce9dcb1809318c752bf2bdc00ca539fcb053252fc098572b5b",
+    "algebra39.py": "f7cc05808f93ef0ea6c2d7a3e2a485be94e4abb8bad4ab09d3d5a70c4d8cc714",
+    "frontier37.py": "31bd47f793215816c44bf9e72661ea24c0a3606bb27015eb9a31b56733b6cf9c",
+    "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41",
+    "real40.mjs": "a544c4fa306480b3710be7990be03b9fcfb30c8d8beeaf5f34340dad396d0d9c",
+    "scar_ops.py": "46bb3d4499fb3309733d52333d978c87a8ee561b1ed5a6f93036aa3794406669",
+    "signed38.py": "bd63969e199cc0909739543517adc7d01961d32754eab8544d34cd25c182ab86"
+  },
+  "controls": "every 5th case is run with predesignated mandatory inputs 0,63 for all strategies; outside-scope single-bit stress is not permitted to use the premise.",
+  "metric": "144 synthetic tables earlier. Here 96 new compiled functions; 6144 decisions. Check every outcome; compare equally weighted query counts, time, counterexamples, rollback and cost-aware route.",
+  "workloads": "four 24-task phases, anonymous rebindings. Reuse vs cold vs fixed-payment direct. No control over host authorization. Price = 1 Boolean question. Synthetic combination, not a user workflow."
+}

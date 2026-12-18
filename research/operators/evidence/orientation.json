@@ -1,0 +1,262 @@
+{
+  "log": "81ed33e023cf8498fb82c664037868a5b659107c87a5601a5cd0cb955ba0e563",
+  "scores": {
+    "exact": {
+      "capped": {
+        "calls": 907,
+        "detected": 3,
+        "issued": 1,
+        "right": 10153,
+        "runs": 8,
+        "total": 32768,
+        "wait": 21677,
+        "wrong": 938
+      },
+      "intervene": {
+        "calls": 4174,
+        "detected": 4,
+        "issued": 4,
+        "right": 15794,
+        "runs": 8,
+        "total": 32768,
+        "wait": 16024,
+        "wrong": 950
+      },
+      "random": {
+        "calls": 3578,
+        "detected": 4,
+        "issued": 4,
+        "right": 16901,
+        "runs": 8,
+        "total": 32768,
+        "wait": 15529,
+        "wrong": 338
+      }
+    },
+    "flip": {
+      "capped": {
+        "calls": 1440,
+        "detected": 0,
+        "issued": 0,
+        "right": 1440,
+        "runs": 8,
+        "total": 32768,
+        "wait": 31328,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 19704,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 19450,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "negative": {
+      "capped": {
+        "calls": 907,
+        "detected": 3,
+        "issued": 1,
+        "right": 10153,
+        "runs": 8,
+        "total": 32768,
+        "wait": 21677,
+        "wrong": 938
+      },
+      "intervene": {
+        "calls": 4174,
+        "detected": 4,
+        "issued": 4,
+        "right": 15794,
+        "runs": 8,
+        "total": 32768,
+        "wait": 16024,
+        "wrong": 950
+      },
+      "random": {
+        "calls": 3578,
+        "detected": 4,
+        "issued": 4,
+        "right": 16901,
+        "runs": 8,
+        "total": 32768,
+        "wait": 15529,
+        "wrong": 338
+      }
+    },
+    "new": {
+      "capped": {
+        "calls": 5759,
+        "detected": 0,
+        "issued": 1,
+        "right": 65931,
+        "runs": 32,
+        "total": 131072,
+        "wait": 65141,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 34919,
+        "detected": 0,
+        "issued": 32,
+        "right": 131072,
+        "runs": 32,
+        "total": 131072,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 47459,
+        "detected": 0,
+        "issued": 32,
+        "right": 131072,
+        "runs": 32,
+        "total": 131072,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "old": {
+      "capped": {
+        "calls": 1440,
+        "detected": 0,
+        "issued": 0,
+        "right": 23014,
+        "runs": 8,
+        "total": 32768,
+        "wait": 9754,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 4611,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 7509,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "pose": {
+      "capped": {
+        "calls": 1440,
+        "detected": 0,
+        "issued": 0,
+        "right": 14050,
+        "runs": 8,
+        "total": 32768,
+        "wait": 18718,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 7032,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 12814,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "priority": {
+      "capped": {
+        "calls": 2880,
+        "detected": 0,
+        "issued": 0,
+        "right": 43701,
+        "runs": 16,
+        "total": 65536,
+        "wait": 21835,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 10484,
+        "detected": 0,
+        "issued": 16,
+        "right": 65536,
+        "runs": 16,
+        "total": 65536,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 16224,
+        "detected": 0,
+        "issued": 16,
+        "right": 65536,
+        "runs": 16,
+        "total": 65536,
+        "wait": 0,
+        "wrong": 0
+      }
+    },
+    "twins": {
+      "capped": {
+        "calls": 1439,
+        "detected": 0,
+        "issued": 1,
+        "right": 29754,
+        "runs": 8,
+        "total": 32768,
+        "wait": 3014,
+        "wrong": 0
+      },
+      "intervene": {
+        "calls": 2310,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      },
+      "random": {
+        "calls": 6480,
+        "detected": 0,
+        "issued": 8,
+        "right": 32768,
+        "runs": 8,
+        "total": 32768,
+        "wait": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "source": "db978f10fb49cb8d8cb95a362e939727ae2a4d88ba44611c21a4b48b66836415"
+}

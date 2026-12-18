@@ -1,0 +1,30 @@
+{
+  "active": "Earlier TTL schedule compared with fixed, least-recently-used, lifetime counts and adaptive. At least two independent earlier signatures before inclusion.",
+  "adaptive": "Choose minimum exponentially weighted shadow losses over past tasks only. Decay 0.75, charge one artificial query unit per installation and 0.10 per active op per round. Re-evaluate acquisition only from completed broad proofs. No future observations.",
+  "arms": [
+    "none",
+    "locked",
+    "recent",
+    "frequent",
+    "renew",
+    "adaptive"
+  ],
+  "capacity": 3,
+  "code": {
+    "algebra39.py": "f7cc05808f93ef0ea6c2d7a3e2a485be94e4abb8bad4ab09d3d5a70c4d8cc714",
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "evolve39.py": "d0d0f7ab012f79880defb5b7834aed17071f26e5a444a241153c7728cefc00e1",
+    "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41",
+    "value43.py": "63ec1941a8ac4e4be15bd3652b806cddcdc4dd7fa70f72487b3859e1a0cfba5d"
+  },
+  "episodes": 4,
+  "holdout": "fresh seeds. Each of four episodes uses a new collection of random functions; four equally long phases. No payload overlap with previous tables.",
+  "length": 48,
+  "phases": [
+    "stable",
+    "change",
+    "diffuse",
+    "return"
+  ],
+  "primary": "report service queries separately, prices, conditional validity, wall time, and costs of replaying shadows. No guarantee that a learned schedule wins."
+}

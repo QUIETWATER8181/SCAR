@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "direct",
+    "random",
+    "guided",
+    "transfer"
+  ],
+  "code": {
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "frontier37.py": "31bd47f793215816c44bf9e72661ea24c0a3606bb27015eb9a31b56733b6cf9c",
+    "proof37.py": "f3b2aacc1ca11f8c94108460a4348512ee0853abba1846c4db1df35deceaf525",
+    "real37.mjs": "d21fb25c85160f02fa3f3c49d5fbed469701690acc31ddc2f9008855b527158c"
+  },
+  "gate": "Declared nondecreasing property required independently. Priority violations are controls only. Direct verification fallback. One query = one reset Boolean outcome.",
+  "n": 12,
+  "optional": "Replay previous count-plane on entire 12-dimensional grid as negative control. Relearn if not transferable. First 16 used to design tests, no training/test independence claim.",
+  "parents": "193872f4d7e7c097773f6dd36edd759ff3f44a7bc8e8af088764774b38c5b7d4",
+  "sources": "16 earlier handles, 8 each of 5 new variants. 4096 cells per handle."
+}

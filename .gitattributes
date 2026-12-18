@@ -4,3 +4,6 @@
 *.json text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
+
+# Preserve the original byte hashes in the offline research bundle.
+research/operators/** -text

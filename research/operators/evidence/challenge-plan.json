@@ -1,0 +1,18 @@
+{
+  "algorithm": {
+    "code": {
+      "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+      "discover35.py": "da25fc42fc45f640417350888504ce860b77ed451e4473b481613ab951a95962",
+      "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41",
+      "refine35.py": "ef73e01881bc873dcda54a884eea317115f5898d95cab0f64891b18d3292ebee"
+    },
+    "maxCalls": 600,
+    "original": "3cb8a6b7b68ec7fd073934175eddaab604053ec9d09d2572105bd05ff5fde18f",
+    "warn": "after missing rare triggers and a coordinate. No hidden recipes consumed by the proposer. Additional count language and paired rotations introduced by designer."
+  },
+  "code": {
+    "challenge35.py": "c64ab8616ef2b3ea70fc7e7fab28213458a0466b2704066b900bfd1b64a77388"
+  },
+  "new": "2x48 fresh contexts: anonymous 2..5 input truth tables, sparse spikes, rotated counts, majority and high-arity obstacles.",
+  "score": "exact structural recovery, prediction on 60 reserved decisions and 128 independent traces per environment. No calibration after target scores."
+}

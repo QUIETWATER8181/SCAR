@@ -1,0 +1,465 @@
+{
+  "chosen": {
+    "frequent": 45,
+    "locked": 35,
+    "none": 66,
+    "recent": 25,
+    "renew": 21
+  },
+  "learn": 67119.0698000064,
+  "log": "e556c08ab09530000e973ff3bbeb7efaf081ffea05cb3fdf2326bbc46ccc61db",
+  "scores": {
+    "all": {
+      "adaptive": {
+        "add": 54,
+        "calls": 3937,
+        "cost": 4026.900000000007,
+        "drop": 42,
+        "rounds": 192,
+        "size": 359
+      },
+      "frequent": {
+        "add": 32,
+        "calls": 3994,
+        "cost": 4079.50000000001,
+        "drop": 20,
+        "rounds": 192,
+        "size": 535
+      },
+      "locked": {
+        "add": 12,
+        "calls": 4001,
+        "cost": 4066.50000000001,
+        "drop": 0,
+        "rounds": 192,
+        "size": 535
+      },
+      "none": {
+        "add": 0,
+        "calls": 4162,
+        "cost": 4162.0,
+        "drop": 0,
+        "rounds": 192,
+        "size": 0
+      },
+      "recent": {
+        "add": 59,
+        "calls": 3903,
+        "cost": 4015.5000000000105,
+        "drop": 47,
+        "rounds": 192,
+        "size": 535
+      },
+      "renew": {
+        "add": 57,
+        "calls": 3931,
+        "cost": 4036.100000000002,
+        "drop": 45,
+        "rounds": 192,
+        "size": 481
+      }
+    },
+    "change": {
+      "adaptive": {
+        "add": 14,
+        "calls": 994,
+        "cost": 1020.1999999999994,
+        "drop": 14,
+        "rounds": 48,
+        "size": 122
+      },
+      "frequent": {
+        "add": 9,
+        "calls": 1071,
+        "cost": 1094.3999999999992,
+        "drop": 9,
+        "rounds": 48,
+        "size": 144
+      },
+      "locked": {
+        "add": 0,
+        "calls": 1116,
+        "cost": 1130.399999999999,
+        "drop": 0,
+        "rounds": 48,
+        "size": 144
+      },
+      "none": {
+        "add": 0,
+        "calls": 1037,
+        "cost": 1037.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 12,
+        "calls": 961,
+        "cost": 987.3999999999991,
+        "drop": 12,
+        "rounds": 48,
+        "size": 144
+      },
+      "renew": {
+        "add": 14,
+        "calls": 978,
+        "cost": 1005.9999999999993,
+        "drop": 14,
+        "rounds": 48,
+        "size": 140
+      }
+    },
+    "diffuse": {
+      "adaptive": {
+        "add": 8,
+        "calls": 1072,
+        "cost": 1086.3999999999999,
+        "drop": 17,
+        "rounds": 48,
+        "size": 64
+      },
+      "frequent": {
+        "add": 4,
+        "calls": 1097,
+        "cost": 1115.399999999999,
+        "drop": 4,
+        "rounds": 48,
+        "size": 144
+      },
+      "locked": {
+        "add": 0,
+        "calls": 1104,
+        "cost": 1118.399999999999,
+        "drop": 0,
+        "rounds": 48,
+        "size": 144
+      },
+      "none": {
+        "add": 0,
+        "calls": 1061,
+        "cost": 1061.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 19,
+        "calls": 1109,
+        "cost": 1142.3999999999992,
+        "drop": 19,
+        "rounds": 48,
+        "size": 144
+      },
+      "renew": {
+        "add": 13,
+        "calls": 1096,
+        "cost": 1120.2000000000003,
+        "drop": 19,
+        "rounds": 48,
+        "size": 112
+      }
+    },
+    "episode0": {
+      "adaptive": {
+        "add": 18,
+        "calls": 949,
+        "cost": 975.4999999999997,
+        "drop": 15,
+        "rounds": 48,
+        "size": 85
+      },
+      "frequent": {
+        "add": 8,
+        "calls": 971,
+        "cost": 992.3999999999992,
+        "drop": 5,
+        "rounds": 48,
+        "size": 134
+      },
+      "locked": {
+        "add": 3,
+        "calls": 977,
+        "cost": 993.3999999999992,
+        "drop": 0,
+        "rounds": 48,
+        "size": 134
+      },
+      "none": {
+        "add": 0,
+        "calls": 1001,
+        "cost": 1001.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 16,
+        "calls": 938,
+        "cost": 967.3999999999993,
+        "drop": 13,
+        "rounds": 48,
+        "size": 134
+      },
+      "renew": {
+        "add": 16,
+        "calls": 941,
+        "cost": 969.9999999999994,
+        "drop": 13,
+        "rounds": 48,
+        "size": 130
+      }
+    },
+    "episode1": {
+      "adaptive": {
+        "add": 11,
+        "calls": 1001,
+        "cost": 1021.7999999999996,
+        "drop": 8,
+        "rounds": 48,
+        "size": 98
+      },
+      "frequent": {
+        "add": 8,
+        "calls": 1019,
+        "cost": 1040.499999999999,
+        "drop": 5,
+        "rounds": 48,
+        "size": 135
+      },
+      "locked": {
+        "add": 3,
+        "calls": 1028,
+        "cost": 1044.499999999999,
+        "drop": 0,
+        "rounds": 48,
+        "size": 135
+      },
+      "none": {
+        "add": 0,
+        "calls": 1062,
+        "cost": 1062.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 15,
+        "calls": 990,
+        "cost": 1018.4999999999991,
+        "drop": 12,
+        "rounds": 48,
+        "size": 135
+      },
+      "renew": {
+        "add": 12,
+        "calls": 977,
+        "cost": 1001.5999999999997,
+        "drop": 9,
+        "rounds": 48,
+        "size": 126
+      }
+    },
+    "episode2": {
+      "adaptive": {
+        "add": 14,
+        "calls": 1002,
+        "cost": 1025.6999999999996,
+        "drop": 11,
+        "rounds": 48,
+        "size": 97
+      },
+      "frequent": {
+        "add": 7,
+        "calls": 995,
+        "cost": 1015.2999999999992,
+        "drop": 4,
+        "rounds": 48,
+        "size": 133
+      },
+      "locked": {
+        "add": 3,
+        "calls": 991,
+        "cost": 1007.299999999999,
+        "drop": 0,
+        "rounds": 48,
+        "size": 133
+      },
+      "none": {
+        "add": 0,
+        "calls": 1064,
+        "cost": 1064.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 11,
+        "calls": 994,
+        "cost": 1018.2999999999992,
+        "drop": 8,
+        "rounds": 48,
+        "size": 133
+      },
+      "renew": {
+        "add": 13,
+        "calls": 1005,
+        "cost": 1028.6000000000004,
+        "drop": 10,
+        "rounds": 48,
+        "size": 106
+      }
+    },
+    "episode3": {
+      "adaptive": {
+        "add": 11,
+        "calls": 985,
+        "cost": 1003.8999999999996,
+        "drop": 8,
+        "rounds": 48,
+        "size": 79
+      },
+      "frequent": {
+        "add": 9,
+        "calls": 1009,
+        "cost": 1031.299999999999,
+        "drop": 6,
+        "rounds": 48,
+        "size": 133
+      },
+      "locked": {
+        "add": 3,
+        "calls": 1005,
+        "cost": 1021.299999999999,
+        "drop": 0,
+        "rounds": 48,
+        "size": 133
+      },
+      "none": {
+        "add": 0,
+        "calls": 1035,
+        "cost": 1035.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 17,
+        "calls": 981,
+        "cost": 1011.2999999999992,
+        "drop": 14,
+        "rounds": 48,
+        "size": 133
+      },
+      "renew": {
+        "add": 16,
+        "calls": 1008,
+        "cost": 1035.9,
+        "drop": 13,
+        "rounds": 48,
+        "size": 119
+      }
+    },
+    "return": {
+      "adaptive": {
+        "add": 16,
+        "calls": 903,
+        "cost": 929.4999999999993,
+        "drop": 7,
+        "rounds": 48,
+        "size": 105
+      },
+      "frequent": {
+        "add": 7,
+        "calls": 905,
+        "cost": 926.3999999999992,
+        "drop": 7,
+        "rounds": 48,
+        "size": 144
+      },
+      "locked": {
+        "add": 0,
+        "calls": 860,
+        "cost": 874.3999999999993,
+        "drop": 0,
+        "rounds": 48,
+        "size": 144
+      },
+      "none": {
+        "add": 0,
+        "calls": 1017,
+        "cost": 1017.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 16,
+        "calls": 912,
+        "cost": 942.3999999999992,
+        "drop": 16,
+        "rounds": 48,
+        "size": 144
+      },
+      "renew": {
+        "add": 18,
+        "calls": 936,
+        "cost": 966.6,
+        "drop": 12,
+        "rounds": 48,
+        "size": 126
+      }
+    },
+    "stable": {
+      "adaptive": {
+        "add": 16,
+        "calls": 968,
+        "cost": 990.7999999999998,
+        "drop": 4,
+        "rounds": 48,
+        "size": 68
+      },
+      "frequent": {
+        "add": 12,
+        "calls": 921,
+        "cost": 943.3000000000002,
+        "drop": 0,
+        "rounds": 48,
+        "size": 103
+      },
+      "locked": {
+        "add": 12,
+        "calls": 921,
+        "cost": 943.3000000000002,
+        "drop": 0,
+        "rounds": 48,
+        "size": 103
+      },
+      "none": {
+        "add": 0,
+        "calls": 1047,
+        "cost": 1047.0,
+        "drop": 0,
+        "rounds": 48,
+        "size": 0
+      },
+      "recent": {
+        "add": 12,
+        "calls": 921,
+        "cost": 943.3000000000002,
+        "drop": 0,
+        "rounds": 48,
+        "size": 103
+      },
+      "renew": {
+        "add": 12,
+        "calls": 921,
+        "cost": 943.3000000000002,
+        "drop": 0,
+        "rounds": 48,
+        "size": 103
+      }
+    }
+  },
+  "shadow": 158221.72769999816,
+  "source": "298aafba186e45fe99ebd58b6c78c08ffc5118dba0c873092fa93cf284cafe8f"
+}

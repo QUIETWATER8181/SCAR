@@ -1,0 +1,15 @@
+{
+  "accounting": "estimated mean total = calibrated local ms + quoted marginal delay per Boolean reply. A batch-enabled host pays once. Test uses actual measured local costs and adds simulated delays only in scoring. No waiting or remote calls.",
+  "code": {
+    "accept40.py": "ae0b3081490ad2ce9dcb1809318c752bf2bdc00ca539fcb053252fc098572b5b",
+    "algebra39.py": "f7cc05808f93ef0ea6c2d7a3e2a485be94e4abb8bad4ab09d3d5a70c4d8cc714",
+    "dispatch41.py": "2ecffc7cb2bdf0d2b6c67e27a2c9aa3fbf0af331f00e2ac61f80276108624100",
+    "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41",
+    "real40.mjs": "a544c4fa306480b3710be7990be03b9fcfb30c8d8beeaf5f34340dad396d0d9c",
+    "scar_ops.py": "46bb3d4499fb3309733d52333d978c87a8ee561b1ed5a6f93036aa3794406669"
+  },
+  "costs": "4b633e22e4e4bf07a4cae9b8e2713939cab408926617d81f5691c7de36d525ef",
+  "safety": "no structural premise on negative controls. All manual obligations must be directly observed. No writes.",
+  "scenarios": 96,
+  "setup": "eight blocks, rotated drift, paired synthetic combinations of local project outputs. Independent seeds, no training with the quoted validation config. Vary price, batching, and forced items."
+}

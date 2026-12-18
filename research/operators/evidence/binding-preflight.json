@@ -1,0 +1,19 @@
+{
+  "arms": [
+    "old",
+    "add",
+    "replace",
+    "direct"
+  ],
+  "cap": 180,
+  "code": {
+    "binding36.py": "5899aad3a4b1a3c45df89403371c6409d59373d6dd792a1b701fc6cbb39806f9",
+    "challenge35.py": "c64ab8616ef2b3ea70fc7e7fab28213458a0466b2704066b900bfd1b64a77388",
+    "common34.py": "17631ece5bf1d7ff8eb1a713a41cfe443339b52fac6b35956040c62cec4f3e9a",
+    "common35.py": "f3e079f2c441d30233eb29d5b28fa2c59746231ea2789845164b2d6288ade3b1",
+    "compose34.py": "cd3d685e31958df405d7b21a71aecfe92745cce43de87ce978473a72b95253b5",
+    "invention.py": "0a876c0bf4ae68313d33d41f6ffb12ef9ac43816324bb406d915c473f6751d41"
+  },
+  "library": "14a8f62011a2ef9bdb4c1fce6d3554f8341a5bdd2fbf5bef2dcee928fb81bfed",
+  "score": "same goal-only selector and smoothing policy, only operator column changes. Replace deliberately excludes legacy rules. Direct baseline cheapest first. Post-hoc transfer on 100 plus 128 fresh tasks."
+}
